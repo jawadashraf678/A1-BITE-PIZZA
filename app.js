@@ -1,0 +1,1448 @@
+/* ==========================================================================
+   A1 Bite Pizza – Complete Interactive Menu, Pizza Builder, Cart & WhatsApp
+   ========================================================================== */
+
+const WHATSAPP_NUMBER = "923285182505";
+const MIN_ORDER_RS = 500;
+
+/* --------------------------------------------------------------------------
+   1. DATA CATALOG (100% from A1 Bite Pizza Content)
+   -------------------------------------------------------------------------- */
+const CATEGORIES = [
+  {
+    id: "pizza",
+    name: "Pizza",
+    desc: "Classic, Stuffed Crust, Crown Crust and Special Flavours.",
+    img: "assets/hero-pizza-cutout.png",
+    cutout: true
+  },
+  {
+    id: "burgers",
+    name: "Burgers",
+    desc: "Zinger, Patty, Chicken Boti, Chief, Tower and Mighty Burgers.",
+    img: "assets/hero-burger-cutout.png",
+    cutout: true
+  },
+  {
+    id: "shawarma",
+    name: "Shawarma",
+    desc: "Chicken, Chicken Cheese, Zinger and Platter Shawarma.",
+    img: "assets/user-chicken-shawarma.png",
+    cutout: true
+  },
+  {
+    id: "chicken",
+    name: "Fried Chicken",
+    desc: "Crispy Fried Chicken, Nuggets and Hot Wings.",
+    img: "assets/hero-wings-cutout.png",
+    cutout: true
+  },
+  {
+    id: "more",
+    name: "Sandwiches & Wraps",
+    desc: "Chicken Club, Fajita, Tikka and Crispy Chicken Wraps.",
+    img: "assets/user-club-sandwich.jpeg",
+    tabTarget: "more"
+  },
+  {
+    id: "fries",
+    name: "Fries & Sides",
+    desc: "Regular, Large, Family and Loaded Fries.",
+    img: "assets/user-fries.jpg"
+  },
+  {
+    id: "more",
+    name: "Pasta",
+    desc: "Crunchy Chicken Pasta and Creamy Pasta.",
+    img: "assets/user-pasta.jpg"
+  },
+  {
+    id: "more",
+    name: "Beverages",
+    desc: "Refreshing drinks and bottled water.",
+    img: "assets/user-cola-next.jpg"
+  }
+];
+
+const PIZZA_SIZES = [
+  { id: "small", name: "Small Pizza", price: 300, img: "assets/user-chicken-tikka.jpeg", desc: "Freshly baked classic small pizza with melted mozzarella and rich sauce." },
+  { id: "medium", name: "Medium Pizza", price: 500, img: "assets/user-chicken-fajita.png", cutout: true, desc: "Perfect medium pan pizza loaded with tender toppings and golden cheese." },
+  { id: "large", name: "Large Pizza", price: 800, img: "assets/user-chicken-supreme.jpeg", desc: "Generous large sharing pizza crafted for friends and family." },
+  { id: "malai-boti", name: "Malai Boti", price: 1000, img: "assets/pizza-malai-boti.jpg", desc: "Creamy malai boti chunks, velvety white sauce drizzle and melted cheese." },
+  { id: "royal-kabab", name: "Royal Kabab", price: 1000, img: "assets/user-royal-kabab.png", cutout: true, desc: "Spiced royal kabab slices, bell peppers, onions and smoky cheese blend." },
+  { id: "crown-crust", name: "Crown Crust", price: 1100, img: "assets/hero-pizza-cutout.png", cutout: true, desc: "Signature crown-pocket crust stuffed with crispy bites and molten cheese." },
+  { id: "stuff-crust", name: "Stuff Crust", price: 1100, img: "assets/pizza-stuff-crust.jpg", desc: "Golden crust rim stuffed end-to-end with rich, stretchy mozzarella." }
+];
+
+const PIZZA_FLAVOURS = [
+  { name: "Chicken Tikka", img: "assets/user-chicken-tikka.jpeg" },
+  { name: "Chicken Fajita", img: "assets/user-chicken-fajita.png", cutout: true },
+  { name: "Chicken Achari", img: "assets/user-a1-special.jpeg" },
+  { name: "Vegi Lover", img: "assets/pizza-royal-kabab.jpg" },
+  { name: "Cheese Lover", img: "assets/pizza-stuff-crust.jpg" },
+  { name: "Chicken Supreme", img: "assets/user-chicken-supreme.jpeg" },
+  { name: "Kabab Crust", img: "assets/hero-pizza-cutout.png", cutout: true },
+  { name: "Chicken Malai Boti", img: "assets/pizza-malai-boti.jpg" },
+  { name: "Royal Kabab", img: "assets/user-royal-kabab.png", cutout: true },
+  { name: "Seekh Kabab", img: "assets/user-royal-kabab.png", cutout: true }
+];
+
+const MENU_ITEMS = [
+  // 4 Signature Pizzas (matched to user's named pizza photos)
+  {
+    id: "pizza-tikka",
+    cat: "pizza",
+    catLabel: "Pizza",
+    name: "Chicken Tikka Pizza",
+    img: "assets/user-chicken-tikka.jpeg",
+    desc: "Freshly baked classic Chicken Tikka pizza with smoky tikka chunks and melted cheese.",
+    variants: [
+      { label: "Small", price: 300 },
+      { label: "Medium", price: 500 },
+      { label: "Large", price: 800 }
+    ]
+  },
+  {
+    id: "pizza-fajita-supreme",
+    cat: "pizza",
+    catLabel: "Pizza",
+    name: "Chicken Fajita & Supreme Pizza",
+    img: "assets/user-chicken-fajita.png",
+    cutout: true,
+    desc: "Select Chicken Fajita, Chicken Supreme, or A1 Special signature flavour.",
+    variants: [
+      { label: "Fajita (M)", price: 500, img: "assets/user-chicken-fajita.png", cutout: true },
+      { label: "Supreme (L)", price: 800, img: "assets/user-chicken-supreme.jpeg", cutout: false },
+      { label: "A1 Special", price: 1000, img: "assets/user-a1-special.jpeg", cutout: false }
+    ]
+  },
+  {
+    id: "pizza-royal-kabab",
+    cat: "pizza",
+    catLabel: "Pizza",
+    name: "Royal Kabab & Malai Boti Pizza",
+    img: "assets/user-royal-kabab.png",
+    cutout: true,
+    desc: "Spiced Royal Kabab or creamy Chicken Malai Boti topped with rich sauces.",
+    variants: [
+      { label: "Royal Kabab", price: 1000, img: "assets/user-royal-kabab.png", cutout: true },
+      { label: "Malai Boti", price: 1000, img: "assets/pizza-malai-boti.jpg", cutout: false }
+    ]
+  },
+  {
+    id: "pizza-crust-special",
+    cat: "pizza",
+    catLabel: "Pizza",
+    name: "Crown & Stuff Crust Pizza",
+    img: "assets/hero-pizza-cutout.png",
+    cutout: true,
+    desc: "Signature Crown Crust or Stuff Crust loaded with premium chicken toppings.",
+    variants: [
+      { label: "Crown Crust", price: 1100, img: "assets/hero-pizza-cutout.png", cutout: true },
+      { label: "Stuff Crust", price: 1100, img: "assets/pizza-stuff-crust.jpg", cutout: false }
+    ]
+  },
+
+  // 4 Best-Selling Burgers (Patty & Zinger matched to user's photos)
+  { id: "burger-patty", cat: "burgers", catLabel: "Burgers", name: "Patty Burger", price: 250, img: "assets/user-patty-burger.png", cutout: true, desc: "Classic juicy patty burger with crisp lettuce, tomato, cheese and signature sauce." },
+  { id: "burger-zinger", cat: "burgers", catLabel: "Burgers", name: "Zinger Burger", price: 300, img: "assets/hero-burger-cutout.png", cutout: true, desc: "Crunchy golden zinger fillet with creamy mayo, cheddar cheese and fresh greens." },
+  { id: "burger-boti", cat: "burgers", catLabel: "Burgers", name: "Chicken Boti Burger", price: 340, img: "assets/user-boti-burger.jpg", desc: "Spiced grilled chicken boti layered with melted cheese and sauce." },
+  {
+    id: "burger-signature",
+    cat: "burgers",
+    catLabel: "Burgers",
+    name: "Chief / Tower / Mighty Burger",
+    img: "assets/zinger-burger.jpg",
+    desc: "Our bigger, bolder signature burgers built for serious cravings.",
+    variants: [
+      { label: "Chief", price: 400 },
+      { label: "Tower", price: 500 },
+      { label: "Mighty", price: 580 }
+    ]
+  },
+
+  // 1 Combined Hot Wings & Crispy Chicken Card
+  {
+    id: "crispy-wings-combo",
+    cat: "chicken",
+    catLabel: "Wings & Chicken",
+    name: "Hot Wings & Crispy Chicken",
+    img: "assets/hero-wings-cutout.png",
+    cutout: true,
+    desc: "Crispy fried chicken pieces, spicy hot wings, and golden nuggets.",
+    variants: [
+      { label: "1 Pc Chicken", price: 250 },
+      { label: "2 Pcs Chicken", price: 440 },
+      { label: "4 Pcs Chicken", price: 880 },
+      { label: "5 Hot Wings", price: 380 },
+      { label: "10 Hot Wings", price: 700 },
+      { label: "5 Nuggets", price: 270 },
+      { label: "10 Nuggets", price: 500 }
+    ]
+  },
+
+  // Shawarma & Wraps (2 Compact Cards, user's Chicken Shawarma photo)
+  {
+    id: "shawarma-special",
+    cat: "shawarma",
+    catLabel: "Shawarma",
+    name: "Special Shawarma",
+    img: "assets/user-chicken-shawarma.png",
+    cutout: true,
+    desc: "Freshly grilled chicken, zinger, cheese and platter shawarma options.",
+    variants: [
+      { label: "Chicken", price: 250 },
+      { label: "Chicken Cheese", price: 300 },
+      { label: "Zinger", price: 350 },
+      { label: "Zinger Cheese", price: 400 },
+      { label: "Platter", price: 600 }
+    ]
+  },
+  {
+    id: "wraps-special",
+    cat: "shawarma",
+    catLabel: "Wraps",
+    name: "Chicken & Crispy Wraps",
+    img: "assets/user-wrap.jpg",
+    desc: "Toasted tortilla wraps packed with tender chicken, cheese and sauces.",
+    variants: [
+      { label: "Chicken Cheese", price: 400 },
+      { label: "Crispy Chicken", price: 450 }
+    ]
+  },
+
+  // 2 Separate Sandwiches (Chicken Sandwich & Club Sandwich matched to user's photos)
+  { id: "sandwich-chicken", cat: "more", catLabel: "Sandwiches", name: "Chicken Sandwich", price: null, img: "assets/user-chicken-sandwich.jpg", desc: "Toasted Fajita & Tikka Chicken sandwich with crisp veggies and sauces." },
+  { id: "sandwich-club", cat: "more", catLabel: "Sandwiches", name: "Club Sandwich", price: null, img: "assets/user-club-sandwich.jpeg", desc: "Triple-layer toasted Chicken Club sandwich served hot with fries and dips." },
+
+  // Fries & Pasta (2 Compact Cards)
+  {
+    id: "fries-all",
+    cat: "fries",
+    catLabel: "Fries & Sides",
+    name: "Crispy & Loaded Fries",
+    img: "assets/user-fries.jpg",
+    desc: "Golden salted fries, creamy loaded fries and crispy loaded fries.",
+    variants: [
+      { label: "Regular", price: 200 },
+      { label: "Large", price: 300 },
+      { label: "Family", price: 400 },
+      { label: "Creamy (M)", price: 500 },
+      { label: "Creamy (L)", price: 700 },
+      { label: "Crispy (M)", price: 500 },
+      { label: "Crispy (L)", price: 700 }
+    ]
+  },
+  { id: "more-pasta", cat: "more", catLabel: "Pasta", name: "Crunchy Chicken & Creamy Pasta", price: null, img: "assets/user-pasta.jpg", desc: "Rich Creamy Pasta and Crunchy Chicken Pasta baked fresh to order." },
+
+  // 2 Separate Drinks (Cola Next & Mineral Water)
+  { id: "drink-coke", cat: "more", catLabel: "Drinks", name: "Cola Next / Soft Drinks", price: null, img: "assets/user-cola-next.jpg", contain: true, bgColor: "#D60B32", desc: "Chilled Cola Next and refreshing soft drinks served cold with your meal." },
+  { id: "drink-water", cat: "more", catLabel: "Drinks", name: "Bottled Mineral Water", price: null, img: "assets/user-mineral-water.jpg", desc: "Pure chilled New Spring bottled mineral water." }
+];
+
+const DEALS_CATALOG = {
+  student: [
+    {
+      id: "deal-st-1",
+      label: "Student Deal",
+      name: "Student Deal 1",
+      price: 470,
+      desc: "Value combo deal made for student cravings.",
+      items: ["1 Zinger Burger", "1 Fries (R)", "1 Reg. Drink"]
+    },
+    {
+      id: "deal-st-2",
+      label: "Student Deal",
+      name: "Student Deal 2",
+      price: 900,
+      desc: "Bigger student meal combo for friends.",
+      items: ["1 Zinger Burger", "1 Small Pizza (R)", "1 Fries (R)", "1 Drink 500ml"]
+    },
+    {
+      id: "deal-st-3",
+      label: "Student Deal",
+      name: "Student Deal 3",
+      price: 1250,
+      desc: "Sharing student combo packed with favourites.",
+      items: ["1 Zinger Burger", "1 Small Pizza (R)", "2 Chicken Pcs", "1 Fries (R)", "1 Drink 500ml"]
+    },
+    {
+      id: "deal-st-4",
+      label: "Student Deal",
+      name: "Student Deal 4",
+      price: 1900,
+      desc: "Mega student group combo feast.",
+      items: ["2 Zinger Burgers", "2 Small Pizzas (R)", "1 Fries (R)", "5 Hot Wings", "1 Drink 1.5 Ltr"]
+    }
+  ],
+  a1special: [
+    {
+      id: "deal-a1-1",
+      label: "A1 Special",
+      name: "A1 Deal 1",
+      price: 1650,
+      desc: "A1 Bite signature family & friends special combo.",
+      items: ["1 Crown Crust (M)", "1 Malai Boti (M)", "1 Drink 1.5 Ltr"]
+    },
+    {
+      id: "deal-a1-2",
+      label: "A1 Special",
+      name: "A1 Deal 2",
+      price: 1700,
+      desc: "Specially prepared A1 combo deal.",
+      items: ["1 Crown Crust (M)", "2 Zinger Burgers", "1 Fries (R)", "1 Drink 1.5 Ltr"]
+    },
+    {
+      id: "deal-a1-3",
+      label: "A1 Special",
+      name: "A1 Deal 3",
+      price: 1450,
+      desc: "Great value A1 signature meal deal.",
+      items: ["2 Zinger Burgers", "2 Boti Burgers", "2 Fries (R)", "1 Drink 1.5 Ltr"]
+    },
+    {
+      id: "deal-a1-4",
+      label: "A1 Special",
+      name: "A1 Deal 4",
+      price: 1900,
+      desc: "Generous A1 Bite special combo feast.",
+      items: ["2 Chicken Shawarmas", "3 Zinger Burgers", "2 Fries (R)", "1 Drink 1.5 Ltr"]
+    },
+    {
+      id: "deal-a1-5",
+      label: "A1 Special",
+      name: "A1 Deal 5",
+      price: 1850,
+      desc: "Packed A1 Bite favourites combo.",
+      items: ["1 Royal Kabab (M)", "2 Chicken Pcs", "2 Zinger Burgers", "1 Drink 1.5 Ltr"]
+    },
+    {
+      id: "deal-a1-6",
+      label: "A1 Special",
+      name: "A1 Deal 6",
+      price: 2200,
+      desc: "Grand A1 Bite feast for family gatherings.",
+      items: ["1 Royal Kabab (M)", "1 Malai Boti (M)", "1 Fajita (M)", "1 Drink 1.5 Ltr"]
+    }
+  ],
+  crispy: [
+    {
+      id: "deal-cr-1",
+      label: "Crispy Deal",
+      name: "Crispy Deal 1",
+      price: 1190,
+      desc: "Crispy chicken & fast-food combo deal.",
+      items: ["2 Zinger Burgers", "5 Hot Wings", "1 Reg Fries", "1 Half Drink"]
+    },
+    {
+      id: "deal-cr-2",
+      label: "Crispy Deal",
+      name: "Crispy Deal 2",
+      price: 1250,
+      desc: "Golden crispy favourites combo.",
+      items: ["1 Zinger Burger", "1 Zinger Wrap", "5 Hot Wings", "1 Reg Fries", "1 Half Drink"]
+    },
+    {
+      id: "deal-cr-3",
+      label: "Crispy Deal",
+      name: "Crispy Deal 3",
+      price: 1450,
+      desc: "Extra-crispy combo meal for sharing.",
+      items: ["1 Zinger Burger", "2 Small Pizzas (R)", "2 Chicken Pcs", "1 Reg Fries", "1 Half Drink"]
+    },
+    {
+      id: "deal-cr-4",
+      label: "Crispy Deal",
+      name: "Crispy Deal 4",
+      price: 1590,
+      desc: "Loaded crispy platter combo.",
+      items: ["2 Small Pizzas (R)", "5 Hot Wings", "1 Half Pasta", "1 Half Drink"]
+    },
+    {
+      id: "deal-cr-5",
+      label: "Crispy Deal",
+      name: "Crispy Deal 5",
+      price: 1990,
+      desc: "Family-friendly crispy deal feast.",
+      items: ["1 Medium Pizza (R)", "2 Zinger Burgers", "5 Hot Wings", "1 Reg Fries", "1 1.5 Ltr Drink"]
+    },
+    {
+      id: "deal-cr-6",
+      label: "Crispy Deal",
+      name: "Crispy Deal 6",
+      price: 2490,
+      desc: "Party-sized crispy chicken & favourites.",
+      items: ["1 Medium Pizza (R)", "1 Small Pizza (R)", "2 Zinger Burgers", "3 Chicken Pcs", "1 Reg Fries", "1 1.5 Ltr Drink"]
+    },
+    {
+      id: "deal-cr-7",
+      label: "Crispy Deal",
+      name: "Crispy Deal 7",
+      price: 2690,
+      desc: "Mega crispy gathering combo.",
+      items: ["5 Chicken Pcs", "10 Hot Wings", "10 Nuggets", "1 Large Fries", "1 1.5 Ltr Drink"]
+    },
+    {
+      id: "deal-cr-8",
+      label: "Crispy Deal",
+      name: "Crispy Deal 8",
+      price: 3190,
+      desc: "Ultimate Crispy Deal 8 super feast.",
+      items: ["1 Large Pizza (R)", "1 Large Pasta", "2 Zinger Burgers", "3 Chicken Pcs", "1 Large Fries", "1 1.5 Ltr Drink"]
+    }
+  ],
+  fourinone: [
+    {
+      id: "deal-4in1-sh",
+      label: "4-in-1 Offer",
+      name: "4 Chicken Shawarma",
+      price: 900,
+      desc: "Includes 4 freshly grilled Chicken Shawarmas.",
+      items: ["4 × Chicken Shawarmas", "Fresh Garlic & Chili Sauces"]
+    },
+    {
+      id: "deal-4in1-zg",
+      label: "4-in-1 Offer",
+      name: "4 Zinger Burgers",
+      price: 1100,
+      desc: "Includes 4 crispy Zinger Burgers.",
+      items: ["4 × Crispy Zinger Burgers", "Fresh Lettuce & Mayo"]
+    },
+    {
+      id: "deal-4in1-bt",
+      label: "4-in-1 Offer",
+      name: "4 Boti Burgers",
+      price: 1260,
+      desc: "Includes 4 flavourful Chicken Boti Burgers.",
+      items: ["4 × Chicken Boti Burgers", "Signature Cheese & Sauce"]
+    },
+    {
+      id: "deal-4in1-ch",
+      label: "4-in-1 Offer",
+      name: "4 Chief Burgers",
+      price: 1500,
+      desc: "Includes 4 loaded Chief Burgers.",
+      items: ["4 × Loaded Chief Burgers", "Rich Sauce & Veggies"]
+    }
+  ]
+};
+
+const REVIEWS = [
+  {
+    heading: "Delicious Food!",
+    quote: "\"The food was delicious and the menu had so many options. Definitely worth trying!\"",
+    author: "A1 Bite Customer",
+    tag: "Verified Food Lover",
+    img: "assets/chef-kitchen.jpg"
+  },
+  {
+    heading: "Loved the Pizza",
+    quote: "\"The pizza was really enjoyable. Loved the taste and the variety of flavours.\"",
+    author: "A1 Bite Customer",
+    tag: "Pizza Fan",
+    img: "assets/customer-portrait.jpg"
+  },
+  {
+    heading: "Great Value Deals",
+    quote: "\"The combo deals are a great option when ordering food with friends and family.\"",
+    author: "A1 Bite Customer",
+    tag: "Combo Deals Customer",
+    img: "assets/combo-feast.jpg"
+  }
+];
+
+/* --------------------------------------------------------------------------
+   2. STATE
+   -------------------------------------------------------------------------- */
+let cart = [];
+let activeDealCat = "student";
+let activeMenuCat = "all";
+let selectedPizzaSize = PIZZA_SIZES[1]; // Default: Medium Pizza (Rs. 500)
+let selectedPizzaFlavour = PIZZA_FLAVOURS[0].name; // Default: Chicken Tikka
+let pizzaPreviewMode = "size"; // Tracks whether user last clicked size or flavour for matching photo
+let selectedVariants = {
+  "pizza-tikka": 1,
+  "pizza-fajita-supreme": 0,
+  "pizza-royal-kabab": 0,
+  "pizza-crust-special": 0,
+  "burger-signature": 2,
+  "crispy-wings-combo": 3,
+  "shawarma-special": 0,
+  "wraps-special": 0,
+  "fries-all": 0
+};
+let activeReviewIdx = 0;
+
+/* --------------------------------------------------------------------------
+   3. HELPERS & CART OPERATIONS
+   -------------------------------------------------------------------------- */
+function formatRs(amount) {
+  return "Rs. " + Number(amount).toLocaleString("en-PK");
+}
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => toast.classList.remove("show"), 2600);
+}
+
+function addToCart(item) {
+  const existing = cart.find((c) => c.id === item.id);
+  if (existing) {
+    existing.qty += 1;
+  } else {
+    cart.push({ ...item, qty: 1 });
+  }
+  updateCartUI();
+  renderDeals();
+  renderMenuItems();
+  showToast(`Added "${item.name}" to your cart!`);
+}
+
+function updateQty(id, delta) {
+  const idx = cart.findIndex((c) => c.id === id);
+  if (idx === -1) return;
+  cart[idx].qty += delta;
+  if (cart[idx].qty <= 0) {
+    cart.splice(idx, 1);
+  }
+  updateCartUI();
+  renderDeals();
+  renderMenuItems();
+}
+
+function getCartQty(id) {
+  const found = cart.find((c) => c.id === id);
+  return found ? found.qty : 0;
+}
+
+function getCartTotals() {
+  return cart.reduce(
+    (acc, item) => {
+      acc.count += item.qty;
+      acc.subtotal += item.price * item.qty;
+      return acc;
+    },
+    { count: 0, subtotal: 0 }
+  );
+}
+
+function updateCartUI() {
+  const { count, subtotal } = getCartTotals();
+  document.getElementById("navCartCount").textContent = count;
+  document.querySelectorAll(".inline-cart-count").forEach((el) => {
+    el.textContent = count;
+  });
+
+  // Mobile sticky cart bar
+  const stickyBar = document.getElementById("mobileStickyCart");
+  document.getElementById("stickyCartCount").textContent = `${count} ${count === 1 ? "Item" : "Items"}`;
+  document.getElementById("stickyCartTotal").textContent = formatRs(subtotal);
+  if (count > 0) {
+    stickyBar.classList.add("visible");
+    stickyBar.setAttribute("aria-hidden", "false");
+  } else {
+    stickyBar.classList.remove("visible");
+    stickyBar.setAttribute("aria-hidden", "true");
+  }
+
+  // Cart drawer progress & subtotal
+  const pct = Math.min(100, Math.round((subtotal / MIN_ORDER_RS) * 100));
+  document.getElementById("cartProgressFill").style.width = `${pct}%`;
+  const progText = document.getElementById("cartProgressText");
+  if (subtotal === 0) {
+    progText.textContent = "Add items worth Rs. 500 to reach minimum delivery order.";
+  } else if (subtotal < MIN_ORDER_RS) {
+    progText.textContent = `Add ${formatRs(MIN_ORDER_RS - subtotal)} more to reach the Rs. 500 minimum delivery order.`;
+  } else {
+    progText.textContent = "Minimum Rs. 500 delivery order reached! Ready to checkout.";
+  }
+
+  document.getElementById("cartSubtotal").textContent = formatRs(subtotal);
+
+  // Render cart rows
+  const list = document.getElementById("cartItemsList");
+  if (cart.length === 0) {
+    list.innerHTML = `
+      <div class="cart-empty">
+        <strong>Your cart is empty</strong>
+        <p>Explore our pizzas, burgers, shawarma, crispy chicken and combo deals to add items.</p>
+      </div>
+    `;
+    return;
+  }
+
+  list.innerHTML = cart
+    .map(
+      (item) => `
+      <div class="cart-row">
+        <div class="cart-row-info">
+          <strong>${item.name}</strong>
+          <small>${formatRs(item.price)} each • Subtotal ${formatRs(item.price * item.qty)}</small>
+        </div>
+        <div class="cart-row-controls">
+          <button type="button" class="cart-mini-btn" data-cart-dec="${item.id}" aria-label="Decrease quantity">−</button>
+          <span><strong>${item.qty}</strong></span>
+          <button type="button" class="cart-mini-btn" data-cart-inc="${item.id}" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+    `
+    )
+    .join("");
+}
+
+/* --------------------------------------------------------------------------
+   4. RENDERERS (Marquee, Pizza Builder, Deals, Menu, Reviews)
+   -------------------------------------------------------------------------- */
+function renderCategories() {
+  const track = document.getElementById("categoryMarqueeTrack");
+  const quickPills = document.getElementById("categoryQuickPills");
+
+  const cardHTML = (cat) => `
+    <div class="category-tile" data-jump-cat="${cat.tabTarget || cat.id}" role="button" tabindex="0">
+      <div class="category-tile-box ${cat.cutout ? "tile-box-cutout" : ""}">
+        <img src="${cat.img}" alt="${cat.name}" class="${cat.cutout ? "cutout-contain" : ""}" loading="lazy" />
+      </div>
+      <h3>${cat.name}</h3>
+      <p>${cat.desc}</p>
+    </div>
+  `;
+
+  // Duplicate twice for seamless infinite CSS marquee loop
+  const itemsMarkup = CATEGORIES.map(cardHTML).join("");
+  track.innerHTML = itemsMarkup + itemsMarkup;
+
+  quickPills.innerHTML = CATEGORIES.map(
+    (cat) => `
+    <button type="button" class="quick-cat-pill" data-jump-cat="${cat.tabTarget || cat.id}">
+      ${cat.name}
+    </button>
+  `
+  ).join("");
+}
+
+function renderPizzaBuilder() {
+  const sizeWrap = document.getElementById("pizzaSizePills");
+  if (!sizeWrap) return;
+
+  sizeWrap.innerHTML = PIZZA_SIZES.map(
+    (sz) => `
+    <button type="button" class="option-pill ${sz.id === selectedPizzaSize.id ? "active" : ""}" data-pizza-size="${sz.id}">
+      ${sz.name} (${formatRs(sz.price)})
+    </button>
+  `
+  ).join("");
+
+  const builderImg = document.querySelector(".pizza-builder-visual img");
+  const builderVisual = document.querySelector(".pizza-builder-visual");
+  if (builderImg) {
+    builderImg.src = selectedPizzaSize.img;
+    builderImg.alt = selectedPizzaSize.name;
+    const isCutoutPreview = Boolean(selectedPizzaSize.cutout);
+    builderImg.classList.toggle("cutout-contain", isCutoutPreview);
+    if (builderVisual) builderVisual.classList.toggle("builder-cutout-bg", isCutoutPreview);
+  }
+
+  document.getElementById("builderSelectionSummary").textContent = selectedPizzaSize.name;
+  document.getElementById("builderLivePrice").textContent = formatRs(selectedPizzaSize.price);
+  document.getElementById("builderPriceDisplay").textContent = formatRs(selectedPizzaSize.price);
+}
+
+function renderDeals() {
+  const grid = document.getElementById("dealsGrid");
+  const deals = DEALS_CATALOG[activeDealCat] || [];
+
+  grid.innerHTML = deals
+    .map((deal) => {
+      const qty = getCartQty(deal.id);
+      const actionHTML =
+        qty > 0
+          ? `<div class="qty-control">
+               <button type="button" class="qty-btn" data-dec-id="${deal.id}">−</button>
+               <span>${qty} in Cart</span>
+               <button type="button" class="qty-btn" data-inc-id="${deal.id}">+</button>
+             </div>`
+          : `<button type="button" class="add-btn add-btn-crimson" data-add-deal="${deal.id}">
+               <span>Add Deal to Cart</span>
+               <span>+</span>
+             </button>`;
+
+      return `
+        <article class="deal-item-card" tabindex="0">
+          <div>
+            <span class="deal-cat-label">${deal.label}</span>
+            <div class="deal-card-top">
+              <h4>${deal.name}</h4>
+              <span class="deal-price-tag">${formatRs(deal.price)}</span>
+            </div>
+            <p class="deal-item-desc">${deal.desc}</p>
+            <span class="deal-hover-hint">Hover / Tap to see included items ↓</span>
+            <div class="deal-items-reveal">
+              <ul class="deal-items-list">
+                ${(deal.items || []).map((it) => `<li>${it}</li>`).join("")}
+              </ul>
+            </div>
+          </div>
+          <div class="card-action-row">${actionHTML}</div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+function renderMenuItems() {
+  const builderPanel = document.getElementById("pizzaBuilderPanel");
+  const grid = document.getElementById("menuCardsGrid");
+
+  builderPanel.style.display = activeMenuCat === "all" || activeMenuCat === "pizza" ? "grid" : "none";
+
+  const filtered = activeMenuCat === "all" ? MENU_ITEMS : MENU_ITEMS.filter((item) => item.cat === activeMenuCat);
+
+  grid.innerHTML = filtered
+    .map((item) => {
+      let price = item.price;
+      let cartId = item.id;
+      let cartName = item.name;
+      let cardImg = item.img;
+      let isCutout = Boolean(item.cutout);
+      let variantHTML = "";
+
+      if (item.variants) {
+        const vIdx = selectedVariants[item.id] || 0;
+        const chosen = item.variants[vIdx];
+        price = chosen.price;
+        if (chosen.img) {
+          cardImg = chosen.img;
+          isCutout = Boolean(chosen.cutout);
+        }
+        cartId = `${item.id}-${chosen.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+        cartName = `${item.name} (${chosen.label})`;
+        variantHTML = `
+          <div class="variant-pills">
+            ${item.variants
+              .map(
+                (v, idx) => `
+              <button type="button" class="variant-pill ${idx === vIdx ? "active" : ""}" data-variant-item="${item.id}" data-variant-idx="${idx}">
+                ${v.label} • ${formatRs(v.price)}
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+        `;
+      }
+
+      let actionHTML = "";
+      if (price === null) {
+        const waMsg = encodeURIComponent(`Assalam-o-Alaikum A1 Bite Pizza! Please share price & order details for: ${item.name}`);
+        actionHTML = `<a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="wa-ask-btn">Ask Price / Order on WhatsApp →</a>`;
+      } else {
+        const qty = getCartQty(cartId);
+        actionHTML =
+          qty > 0
+            ? `<div class="qty-control">
+                 <button type="button" class="qty-btn" data-dec-id="${cartId}">−</button>
+                 <span>${qty} in Cart</span>
+                 <button type="button" class="qty-btn" data-inc-id="${cartId}">+</button>
+               </div>`
+            : `<button type="button" class="add-btn" data-add-menu="${item.id}">
+                 <span>Add to Cart</span>
+                 <span>+</span>
+               </button>`;
+      }
+
+      return `
+        <article class="menu-card">
+          <div class="menu-card-img ${isCutout ? "card-img-cutout" : ""}" ${item.bgColor ? `style="background:${item.bgColor};"` : ""}>
+            <img src="${cardImg}" alt="${item.name}" class="${isCutout ? "cutout-contain" : item.contain ? "drink-contain" : ""}" loading="lazy" />
+            <span class="menu-card-cat">${item.catLabel}</span>
+          </div>
+          <div class="menu-card-body">
+            <div>
+              <div class="menu-card-top">
+                <h3 class="menu-card-title">${item.name}</h3>
+                <span class="menu-card-price">${price !== null ? formatRs(price) : "Ask Price"}</span>
+              </div>
+              <p class="menu-card-desc">${item.desc}</p>
+              ${variantHTML}
+            </div>
+            <div class="card-action-row">${actionHTML}</div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+function renderReviews() {
+  const track = document.getElementById("reviewsMarqueeTrack");
+  if (!track) return;
+
+  const cardsMarkup = REVIEWS.map(
+    (rev) => `
+    <article class="review-marquee-card">
+      <div class="review-marquee-portrait">
+        <img src="${rev.img}" alt="${rev.heading}" loading="lazy" />
+      </div>
+      <div class="review-marquee-body">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <h3 class="review-heading">${rev.heading}</h3>
+        <blockquote class="review-quote">${rev.quote}</blockquote>
+        <div class="review-author">
+          <strong>${rev.author}</strong>
+          <span>${rev.tag}</span>
+        </div>
+      </div>
+    </article>
+  `
+  ).join("");
+
+  // Duplicate cleanly twice per half for wide screens -> seamless continuous LTR marquee
+  const halfSet = cardsMarkup + cardsMarkup;
+  track.innerHTML = halfSet + halfSet;
+}
+
+/* --------------------------------------------------------------------------
+   5. CART DRAWER & WHATSAPP CHECKOUT
+   -------------------------------------------------------------------------- */
+function openCart() {
+  document.getElementById("cartBackdrop").classList.add("open");
+  document.getElementById("cartDrawer").classList.add("open");
+  document.getElementById("cartDrawer").setAttribute("aria-hidden", "false");
+}
+
+function closeCart() {
+  document.getElementById("cartBackdrop").classList.remove("open");
+  document.getElementById("cartDrawer").classList.remove("open");
+  document.getElementById("cartDrawer").setAttribute("aria-hidden", "true");
+}
+
+function buildWhatsAppOrderText(name, phone, address, notes) {
+  const { subtotal } = getCartTotals();
+  const lines = [
+    "🍕 *NEW ORDER – A1 BITE PIZZA*",
+    "──────────────────────",
+    "*Order Items:*"
+  ];
+
+  cart.forEach((item, idx) => {
+    lines.push(`${idx + 1}. ${item.name} × ${item.qty} = ${formatRs(item.price * item.qty)}`);
+  });
+
+  lines.push("──────────────────────");
+  lines.push(`*Items Subtotal:* ${formatRs(subtotal)}`);
+  lines.push("*Delivery Charges:* Rs. 50–100");
+  if (subtotal < MIN_ORDER_RS) {
+    lines.push(`_Note: Below minimum order (${formatRs(MIN_ORDER_RS)})_`);
+  }
+  lines.push("──────────────────────");
+  lines.push(`*Customer Name:* ${name || "Not provided"}`);
+  lines.push(`*Phone:* ${phone || "Not provided"}`);
+  lines.push(`*Delivery Address:* ${address || "Not provided"}`);
+  if (notes) lines.push(`*Notes:* ${notes}`);
+
+  return lines.join("\n");
+}
+
+/* --------------------------------------------------------------------------
+   6. EVENT LISTENERS & SCROLL ANIMATIONS
+   -------------------------------------------------------------------------- */
+document.addEventListener("DOMContentLoaded", () => {
+  renderCategories();
+  renderPizzaBuilder();
+  renderDeals();
+  renderMenuItems();
+  renderReviews();
+  updateCartUI();
+
+  // Header scroll state
+  const header = document.getElementById("siteHeader");
+  window.addEventListener("scroll", () => {
+    header.classList.toggle("scrolled", window.scrollY > 30);
+  });
+
+  // Mobile Nav Drawer
+  const mobileBtn = document.getElementById("mobileMenuBtn");
+  const mobileDrawer = document.getElementById("mobileDrawer");
+  mobileBtn.addEventListener("click", () => {
+    const isOpen = mobileDrawer.classList.toggle("open");
+    mobileBtn.setAttribute("aria-expanded", String(isOpen));
+    mobileDrawer.setAttribute("aria-hidden", String(!isOpen));
+  });
+  mobileDrawer.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      mobileDrawer.classList.remove("open");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // Cart Drawer Triggers
+  document.getElementById("openCartBtn").addEventListener("click", openCart);
+  document.querySelectorAll(".open-cart-trigger").forEach((btn) => btn.addEventListener("click", openCart));
+  document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+  document.getElementById("cartBackdrop").addEventListener("click", closeCart);
+
+  // Add Custom Pizza from Builder
+  document.getElementById("addCustomPizzaBtn").addEventListener("click", () => {
+    const id = `pizza-${selectedPizzaSize.id}`;
+    addToCart({
+      id,
+      name: selectedPizzaSize.name,
+      price: selectedPizzaSize.price
+    });
+  });
+
+  // Delegated Clicks (Categories, Pizza Builder, Deals, Menu, Cart)
+  document.addEventListener("click", (e) => {
+    // Tap deal card on touch/mobile to toggle included items
+    const dealCard = e.target.closest(".deal-item-card");
+    if (dealCard && !e.target.closest("button")) {
+      dealCard.classList.toggle("expanded");
+      return;
+    }
+
+    // Jump from Category Marquee / Quick Pills to Menu Filter
+    const jumpCat = e.target.closest("[data-jump-cat]");
+    if (jumpCat) {
+      const cat = jumpCat.dataset.jumpCat;
+      activeMenuCat = cat;
+      document.querySelectorAll(".menu-tab").forEach((t) => {
+        t.classList.toggle("active", t.dataset.menuCat === cat);
+      });
+      renderMenuItems();
+      document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+
+    // Jump from Bento Deal Card to Deals Explorer Tab
+    const jumpDeal = e.target.closest("[data-jump-deal]");
+    if (jumpDeal) {
+      const cat = jumpDeal.dataset.jumpDeal;
+      activeDealCat = cat;
+      document.querySelectorAll(".deal-tab").forEach((t) => {
+        t.classList.toggle("active", t.dataset.dealCat === cat);
+      });
+      renderDeals();
+      document.getElementById("dealsExplorer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      return;
+    }
+
+    // Deal Tab Click
+    const dealTab = e.target.closest(".deal-tab");
+    if (dealTab) {
+      activeDealCat = dealTab.dataset.dealCat;
+      document.querySelectorAll(".deal-tab").forEach((t) => t.classList.toggle("active", t === dealTab));
+      renderDeals();
+      return;
+    }
+
+    // Menu Category Tab Click
+    const menuTab = e.target.closest(".menu-tab");
+    if (menuTab) {
+      activeMenuCat = menuTab.dataset.menuCat;
+      document.querySelectorAll(".menu-tab").forEach((t) => t.classList.toggle("active", t === menuTab));
+      renderMenuItems();
+      return;
+    }
+
+    // Pizza Size Selector
+    const sizePill = e.target.closest("[data-pizza-size]");
+    if (sizePill) {
+      selectedPizzaSize = PIZZA_SIZES.find((s) => s.id === sizePill.dataset.pizzaSize) || PIZZA_SIZES[0];
+      pizzaPreviewMode = "size";
+      renderPizzaBuilder();
+      if (activeMenuCat === "pizza") renderMenuItems();
+      return;
+    }
+
+    // Pizza Flavour Selector
+    const flavourPill = e.target.closest("[data-pizza-flavour]");
+    if (flavourPill) {
+      selectedPizzaFlavour = flavourPill.dataset.pizzaFlavour;
+      pizzaPreviewMode = "flavour";
+      renderPizzaBuilder();
+      if (activeMenuCat === "pizza") renderMenuItems();
+      return;
+    }
+
+    // Quick-add Pizza card
+    const quickPizza = e.target.closest("[data-quick-pizza]");
+    if (quickPizza) {
+      const sz = PIZZA_SIZES.find((s) => s.id === quickPizza.dataset.quickPizza);
+      if (sz) {
+        addToCart({
+          id: `pizza-${sz.id}-${selectedPizzaFlavour.toLowerCase().replace(/\s+/g, "-")}`,
+          name: `${sz.name} (${selectedPizzaFlavour})`,
+          price: sz.price
+        });
+      }
+      return;
+    }
+
+    // Variant Pill on Loaded Fries
+    const varPill = e.target.closest("[data-variant-item]");
+    if (varPill) {
+      selectedVariants[varPill.dataset.variantItem] = Number(varPill.dataset.variantIdx);
+      renderMenuItems();
+      return;
+    }
+
+    // Add Deal to Cart
+    const addDealBtn = e.target.closest("[data-add-deal]");
+    if (addDealBtn) {
+      const allDeals = Object.values(DEALS_CATALOG).flat();
+      const deal = allDeals.find((d) => d.id === addDealBtn.dataset.addDeal);
+      if (deal) addToCart({ id: deal.id, name: deal.name, price: deal.price });
+      return;
+    }
+
+    // Add Menu Item to Cart
+    const addMenuBtn = e.target.closest("[data-add-menu]");
+    if (addMenuBtn) {
+      const item = MENU_ITEMS.find((m) => m.id === addMenuBtn.dataset.addMenu);
+      if (item) {
+        if (item.variants) {
+          const chosen = item.variants[selectedVariants[item.id] || 0];
+          addToCart({
+            id: `${item.id}-${chosen.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
+            name: `${item.name} (${chosen.label})`,
+            price: chosen.price
+          });
+        } else if (item.price !== null) {
+          addToCart({ id: item.id, name: item.name, price: item.price });
+        }
+      }
+      return;
+    }
+
+    // Quantity Controls (Cards + Cart Drawer)
+    const incBtn = e.target.closest("[data-inc-id], [data-cart-inc]");
+    if (incBtn) {
+      updateQty(incBtn.dataset.incId || incBtn.dataset.cartInc, 1);
+      return;
+    }
+    const decBtn = e.target.closest("[data-dec-id], [data-cart-dec]");
+    if (decBtn) {
+      updateQty(decBtn.dataset.decId || decBtn.dataset.cartDec, -1);
+      return;
+    }
+
+    // Review Dots (legacy guard if absent)
+  });
+
+  // FAQ Accordion
+  document.querySelectorAll(".faq-question").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = btn.closest(".faq-item");
+      const wasOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach((el) => {
+        el.classList.remove("open");
+        el.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+        el.querySelector(".faq-icon").textContent = "+";
+      });
+      if (!wasOpen) {
+        item.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+        btn.querySelector(".faq-icon").textContent = "−";
+      }
+    });
+  });
+
+  // WhatsApp Checkout Form Submit
+  document.getElementById("checkoutForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (cart.length === 0) {
+      showToast("Please add at least one item to your cart first!");
+      return;
+    }
+    const { subtotal } = getCartTotals();
+    if (subtotal < MIN_ORDER_RS) {
+      showToast(`Minimum delivery order is ${formatRs(MIN_ORDER_RS)}. Please add ${formatRs(MIN_ORDER_RS - subtotal)} more.`);
+      return;
+    }
+
+    const name = document.getElementById("custName").value.trim();
+    const phone = document.getElementById("custPhone").value.trim();
+    const address = document.getElementById("custAddress").value.trim();
+    const notes = document.getElementById("custNotes").value.trim();
+
+    const text = buildWhatsAppOrderText(name, phone, address, notes);
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+  });
+
+  // Copy Order Summary Fallback
+  document.getElementById("copyOrderBtn").addEventListener("click", async () => {
+    if (cart.length === 0) {
+      showToast("Your cart is empty.");
+      return;
+    }
+    const name = document.getElementById("custName").value.trim();
+    const phone = document.getElementById("custPhone").value.trim();
+    const address = document.getElementById("custAddress").value.trim();
+    const notes = document.getElementById("custNotes").value.trim();
+    const text = buildWhatsAppOrderText(name, phone, address, notes);
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast("Order summary copied! Paste in WhatsApp (0328-5182505).");
+    } catch {
+      showToast("Please use Order on WhatsApp button.");
+    }
+  });
+
+  // Scroll Reveal Observer (Base) -> Replaced by enhanced word & section observer below
+
+  // ------------------------------------------------------------------------
+  // 1. Word-by-Word Title & Headline Animations Across Entire Landing Page
+  // ------------------------------------------------------------------------
+  function initWordAnimations() {
+    const targets = document.querySelectorAll(
+      ".hero-title, .section-title, .cta-title, .hero-subtitle, .section-desc, .eyebrow"
+    );
+
+    targets.forEach((el) => {
+      if (el.dataset.wordsReady) return;
+      el.dataset.wordsReady = "1";
+      el.classList.add("word-split-ready");
+
+      let wordIndex = 0;
+      const walk = (node) => {
+        if (node.nodeType === Node.TEXT_NODE) {
+          const text = node.textContent;
+          if (!text.trim()) return;
+          const frag = document.createDocumentFragment();
+          const parts = text.split(/(\s+)/);
+          parts.forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) {
+              frag.appendChild(document.createTextNode(part));
+            } else {
+              const span = document.createElement("span");
+              span.className = "word-token";
+              span.style.setProperty("--wi", String(Math.min(wordIndex, 18)));
+              span.textContent = part;
+              frag.appendChild(span);
+              wordIndex += 1;
+            }
+          });
+          node.parentNode.replaceChild(frag, node);
+        } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName !== "BR") {
+          Array.from(node.childNodes).forEach(walk);
+        }
+      };
+
+      Array.from(el.childNodes).forEach(walk);
+    });
+  }
+
+  initWordAnimations();
+
+  // ------------------------------------------------------------------------
+  // 2. Section-Specific Distinct Entrance Classes + Staggered Cards
+  // ------------------------------------------------------------------------
+  function applySectionAnimations() {
+    // Bento Deals: Left slides left, Right slides right
+    document.querySelectorAll(".bento-left-stack").forEach((el) => el.classList.add("anim-slide-left"));
+    document.querySelectorAll(".bento-emerald").forEach((el) => el.classList.add("anim-slide-right"));
+    // Pizza Builder: Zoom + de-blur
+    const builder = document.getElementById("pizzaBuilderPanel");
+    if (builder) builder.classList.add("anim-zoom-blur");
+    // About Us: Arched image slides left, copy slides right
+    document.querySelectorAll(".about-arch-wrap").forEach((el) => el.classList.add("anim-slide-left"));
+    document.querySelectorAll(".about-content").forEach((el) => el.classList.add("anim-slide-right"));
+    // Why Choose Us: Fan tilt cards with stagger
+    document.querySelectorAll(".why-card").forEach((el, idx) => {
+      el.classList.add("anim-fan-tilt");
+      el.style.transitionDelay = `${idx * 90}ms`;
+    });
+    // Ordering & Delivery: 3D Flip-Up photo cards & directional split
+    document.querySelectorAll(".order-photo-card").forEach((el, idx) => {
+      el.classList.add("anim-flip-up");
+      el.style.transitionDelay = `${idx * 110}ms`;
+    });
+    document.querySelectorAll(".steps-card").forEach((el) => el.classList.add("anim-slide-left"));
+    document.querySelectorAll(".delivery-info-card").forEach((el) => el.classList.add("anim-slide-right"));
+    // Reviews Spotlight: Zoom blur
+    const spotlight = document.getElementById("testimonialSpotlight");
+    if (spotlight) spotlight.classList.add("anim-zoom-blur");
+    // FAQ items: Sequential slide from right
+    document.querySelectorAll(".faq-item").forEach((el, idx) => {
+      el.classList.add("anim-slide-right");
+      el.style.transitionDelay = `${idx * 75}ms`;
+    });
+    // Feast Gallery: Fan tilt mosaic
+    document.querySelectorAll(".feast-item").forEach((el, idx) => {
+      el.classList.add("anim-fan-tilt");
+      el.style.transitionDelay = `${idx * 85}ms`;
+    });
+  }
+
+  applySectionAnimations();
+
+  // Scroll Reveal Observer (Replays every time elements scroll into view)
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+        } else {
+          entry.target.classList.remove("in-view");
+        }
+      });
+    },
+    { threshold: 0.02, rootMargin: "0px" }
+  );
+
+  document
+    .querySelectorAll(
+      ".reveal-up, .reveal-scale, .word-split-ready, .anim-slide-left, .anim-slide-right, .anim-zoom-blur, .anim-flip-up, .anim-fan-tilt"
+    )
+    .forEach((el) => observer.observe(el));
+
+  // Trigger hero words immediately on load
+  document.querySelectorAll(".hero-section .word-split-ready").forEach((el) => {
+    requestAnimationFrame(() => el.classList.add("in-view"));
+  });
+
+  // ------------------------------------------------------------------------
+  // 3. Number Counting Animation (Replays every time stats scroll into view)
+  // ------------------------------------------------------------------------
+  const countObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const el = entry.target;
+        const target = Number(el.dataset.countTo || 0);
+        const prefix = el.dataset.prefix || "";
+        const suffix = el.dataset.suffix || "";
+
+        if (!entry.isIntersecting) {
+          if (el._countRaf) {
+            cancelAnimationFrame(el._countRaf);
+            el._countRaf = null;
+          }
+          el.dataset.counting = "";
+          el.textContent = `${prefix}0${suffix}`;
+          return;
+        }
+
+        if (el.dataset.counting === "1") return;
+        el.dataset.counting = "1";
+
+        const duration = 1150;
+        const start = performance.now();
+
+        function step(now) {
+          const progress = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.round(target * eased);
+          el.textContent = `${prefix}${current.toLocaleString("en-PK")}${suffix}`;
+          if (progress < 1) {
+            el._countRaf = requestAnimationFrame(step);
+          } else {
+            el.textContent = `${prefix}${target.toLocaleString("en-PK")}${suffix}`;
+            el._countRaf = null;
+          }
+        }
+        el._countRaf = requestAnimationFrame(step);
+      });
+    },
+    { threshold: 0.15 }
+  );
+
+  document.querySelectorAll(".count-num").forEach((el) => countObserver.observe(el));
+
+  // ------------------------------------------------------------------------
+  // 4. Subtle 3D Interactive Tilt on Cards (Desktop Pointer)
+  // ------------------------------------------------------------------------
+  if (!("ontouchstart" in window)) {
+    document.addEventListener("mousemove", (e) => {
+      const card = e.target.closest(".menu-card, .deal-item-card, .why-card");
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(900px) translateY(-7px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) scale(1.015)`;
+    });
+    document.addEventListener(
+      "mouseout",
+      (e) => {
+        const card = e.target.closest(".menu-card, .deal-item-card, .why-card");
+        if (card && !card.contains(e.relatedTarget)) {
+          card.style.transform = "";
+        }
+      },
+      true
+    );
+  }
+
+  // Hero Animated Background Particles & Subtle Mouse Parallax for Leaves/Chilies
+  const particlesContainer = document.getElementById("heroParticles");
+  if (particlesContainer) {
+    const sparkCount = 34;
+    for (let i = 0; i < sparkCount; i++) {
+      const sp = document.createElement("span");
+      sp.className = "hero-spark";
+      const size = 5 + (i % 5) * 3;
+      sp.style.width = `${size}px`;
+      sp.style.height = `${size}px`;
+      sp.style.left = `${(i * 3.1 + 2) % 98}%`;
+      sp.style.top = `${12 + ((i * 11) % 78)}%`;
+      sp.style.setProperty("--dur", `${5.5 + (i % 5) * 1.3}s`);
+      sp.style.setProperty("--delay", `${(i % 8) * 0.45}s`);
+      particlesContainer.appendChild(sp);
+    }
+  }
+
+  const heroSection = document.getElementById("home");
+  const garnishItems = document.querySelectorAll(".garnish-item[data-parallax]");
+  if (heroSection && garnishItems.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    heroSection.addEventListener("mousemove", (e) => {
+      const rect = heroSection.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width - 0.5;
+      const ny = (e.clientY - rect.top) / rect.height - 0.5;
+      garnishItems.forEach((el) => {
+        const depth = Number(el.dataset.parallax) || 16;
+        el.style.marginLeft = `${(nx * depth).toFixed(1)}px`;
+        el.style.marginTop = `${(ny * depth).toFixed(1)}px`;
+      });
+    });
+  }
+
+  // ------------------------------------------------------------------------
+  // 3D Rotating Hero Trio Carousel (Pizza <-> Burger <-> Wings)
+  // Center -> Left (behind), Right -> Center (dominant), Left -> Right (behind)
+  // ------------------------------------------------------------------------
+  const trioStage = document.getElementById("heroTrioStage");
+  const trioCards = Array.from(document.querySelectorAll(".trio-card"));
+  const trioDots = Array.from(document.querySelectorAll("[data-trio-go]"));
+  let trioStep = 0; // 0: Pizza center, 1: Burger center, 2: Wings center
+  let trioTimer = null;
+
+  function applyTrioPositions(centerIdx) {
+    const total = trioCards.length;
+    if (!total) return;
+    trioStep = ((centerIdx % total) + total) % total;
+    const rightIdx = (trioStep + 1) % total;
+    const leftIdx = (trioStep + 2) % total;
+
+    trioCards.forEach((card, idx) => {
+      if (idx === trioStep) card.setAttribute("data-slot", "center");
+      else if (idx === rightIdx) card.setAttribute("data-slot", "right");
+      else if (idx === leftIdx) card.setAttribute("data-slot", "left");
+    });
+
+    trioDots.forEach((dot, idx) => {
+      dot.classList.toggle("active", idx === trioStep);
+    });
+  }
+
+  function startTrioAutoRotate() {
+    stopTrioAutoRotate();
+    trioTimer = setInterval(() => {
+      applyTrioPositions(trioStep + 1);
+    }, 2800);
+  }
+
+  function stopTrioAutoRotate() {
+    if (trioTimer) {
+      clearInterval(trioTimer);
+      trioTimer = null;
+    }
+  }
+
+  if (trioCards.length === 3) {
+    applyTrioPositions(0);
+    startTrioAutoRotate();
+
+    trioCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        const idx = Number(card.dataset.trioIndex);
+        applyTrioPositions(idx);
+        startTrioAutoRotate();
+      });
+      card.addEventListener("mouseenter", stopTrioAutoRotate);
+      card.addEventListener("mouseleave", startTrioAutoRotate);
+    });
+
+    trioDots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        applyTrioPositions(Number(dot.dataset.trioGo));
+        startTrioAutoRotate();
+      });
+    });
+  }
+
+  // ------------------------------------------------------------------------
+  // Buttery Smooth Inertial Wheel Scroll + Eased Anchor Navigation
+  // ------------------------------------------------------------------------
+  const isTouchDevice = "ontouchstart" in window || navigator.maxTouchPoints > 0;
+
+  if (!isTouchDevice) {
+    let targetY = window.scrollY;
+    let currentY = window.scrollY;
+    let isAnimatingScroll = false;
+
+    function maxScrollY() {
+      return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    }
+
+    function tickSmoothScroll() {
+      const diff = targetY - currentY;
+      currentY += diff * 0.11;
+      window.scrollTo(0, currentY);
+
+      if (Math.abs(diff) > 0.5) {
+        requestAnimationFrame(tickSmoothScroll);
+      } else {
+        window.scrollTo(0, targetY);
+        currentY = targetY;
+        isAnimatingScroll = false;
+      }
+    }
+
+    window.addEventListener(
+      "wheel",
+      (e) => {
+        if (e.ctrlKey || e.target.closest(".cart-drawer")) return;
+        e.preventDefault();
+        if (!isAnimatingScroll) {
+          currentY = window.scrollY;
+          targetY = window.scrollY;
+        }
+        targetY = Math.max(0, Math.min(maxScrollY(), targetY + e.deltaY * 1.05));
+        if (!isAnimatingScroll) {
+          isAnimatingScroll = true;
+          requestAnimationFrame(tickSmoothScroll);
+        }
+      },
+      { passive: false }
+    );
+
+    window.addEventListener("scroll", () => {
+      if (!isAnimatingScroll) {
+        targetY = window.scrollY;
+        currentY = window.scrollY;
+      }
+    });
+
+    // Smoothly sync anchor link clicks with targetY
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener("click", (e) => {
+        const hash = anchor.getAttribute("href");
+        if (!hash || hash === "#") return;
+        const dest = document.querySelector(hash);
+        if (!dest) return;
+        e.preventDefault();
+        const destTop = Math.max(0, Math.min(maxScrollY(), dest.getBoundingClientRect().top + window.scrollY - 76));
+        currentY = window.scrollY;
+        targetY = destTop;
+        if (!isAnimatingScroll) {
+          isAnimatingScroll = true;
+          requestAnimationFrame(tickSmoothScroll);
+        }
+      });
+    });
+  }
+});
