@@ -65,9 +65,9 @@ const CATEGORIES = [
 ];
 
 const PIZZA_SIZES = [
-  { id: "small", name: "Small Pizza", price: 300, img: "assets/user-chicken-tikka.jpeg", desc: "Freshly baked classic small pizza with melted mozzarella and rich sauce." },
-  { id: "medium", name: "Medium Pizza", price: 500, img: "assets/user-chicken-fajita.png", cutout: true, desc: "Perfect medium pan pizza loaded with tender toppings and golden cheese." },
-  { id: "large", name: "Large Pizza", price: 800, img: "assets/user-chicken-supreme.jpeg", desc: "Generous large sharing pizza crafted for friends and family." },
+  { id: "small", name: "Small Pizza", price: 300, img: "assets/pizza-tikka-new.jpg", desc: "Freshly baked classic small pizza with melted mozzarella and rich sauce." },
+  { id: "medium", name: "Medium Pizza", price: 500, img: "assets/pizza-fajita-new.jpg", desc: "Perfect medium pan pizza loaded with tender toppings and golden cheese." },
+  { id: "large", name: "Large Pizza", price: 800, img: "assets/pizza-supreme-new.jpg", desc: "Generous large sharing pizza crafted for friends and family." },
   { id: "malai-boti", name: "Malai Boti", price: 1000, img: "assets/pizza-malai-boti.jpg", desc: "Creamy malai boti chunks, velvety white sauce drizzle and melted cheese." },
   { id: "royal-kabab", name: "Royal Kabab", price: 1000, img: "assets/user-royal-kabab.png", cutout: true, desc: "Spiced royal kabab slices, bell peppers, onions and smoky cheese blend." },
   { id: "crown-crust", name: "Crown Crust", price: 1100, img: "assets/hero-pizza-cutout.png", cutout: true, desc: "Signature crown-pocket crust stuffed with crispy bites and molten cheese." },
@@ -75,12 +75,12 @@ const PIZZA_SIZES = [
 ];
 
 const PIZZA_FLAVOURS = [
-  { name: "Chicken Tikka", img: "assets/user-chicken-tikka.jpeg" },
-  { name: "Chicken Fajita", img: "assets/user-chicken-fajita.png", cutout: true },
-  { name: "Chicken Achari", img: "assets/user-a1-special.jpeg" },
+  { name: "Chicken Tikka", img: "assets/pizza-tikka-new.jpg" },
+  { name: "Chicken Fajita", img: "assets/pizza-fajita-new.jpg" },
+  { name: "Chicken Achari", img: "assets/pizza-a1-special-new.jpg" },
   { name: "Vegi Lover", img: "assets/pizza-royal-kabab.jpg" },
   { name: "Cheese Lover", img: "assets/pizza-stuff-crust.jpg" },
-  { name: "Chicken Supreme", img: "assets/user-chicken-supreme.jpeg" },
+  { name: "Chicken Supreme", img: "assets/pizza-supreme-new.jpg" },
   { name: "Kabab Crust", img: "assets/hero-pizza-cutout.png", cutout: true },
   { name: "Chicken Malai Boti", img: "assets/pizza-malai-boti.jpg" },
   { name: "Royal Kabab", img: "assets/user-royal-kabab.png", cutout: true },
@@ -88,13 +88,13 @@ const PIZZA_FLAVOURS = [
 ];
 
 const MENU_ITEMS = [
-  // 4 Signature Pizzas (matched to user's named pizza photos)
+  // 4 Signature Pizzas (matched with clean DSLR photography)
   {
     id: "pizza-tikka",
     cat: "pizza",
     catLabel: "Pizza",
     name: "Chicken Tikka Pizza",
-    img: "assets/user-chicken-tikka.jpeg",
+    img: "assets/pizza-tikka-new.jpg",
     desc: "Freshly baked classic Chicken Tikka pizza with smoky tikka chunks and melted cheese.",
     variants: [
       { label: "Small", price: 300 },
@@ -107,13 +107,12 @@ const MENU_ITEMS = [
     cat: "pizza",
     catLabel: "Pizza",
     name: "Chicken Fajita & Supreme Pizza",
-    img: "assets/user-chicken-fajita.png",
-    cutout: true,
+    img: "assets/pizza-fajita-new.jpg",
     desc: "Select Chicken Fajita, Chicken Supreme, or A1 Special signature flavour.",
     variants: [
-      { label: "Fajita (M)", price: 500, img: "assets/user-chicken-fajita.png", cutout: true },
-      { label: "Supreme (L)", price: 800, img: "assets/user-chicken-supreme.jpeg", cutout: false },
-      { label: "A1 Special", price: 1000, img: "assets/user-a1-special.jpeg", cutout: false }
+      { label: "Fajita (M)", price: 500, img: "assets/pizza-fajita-new.jpg", cutout: false },
+      { label: "Supreme (L)", price: 800, img: "assets/pizza-supreme-new.jpg", cutout: false },
+      { label: "A1 Special", price: 1000, img: "assets/pizza-a1-special-new.jpg", cutout: false }
     ]
   },
   {
