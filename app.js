@@ -68,10 +68,10 @@ const PIZZA_SIZES = [
   { id: "small", name: "Small Pizza", price: 300, img: "assets/pizza-tikka-new.jpg", desc: "Freshly baked classic small pizza with melted mozzarella and rich sauce." },
   { id: "medium", name: "Medium Pizza", price: 500, img: "assets/pizza-fajita-new.jpg", desc: "Perfect medium pan pizza loaded with tender toppings and golden cheese." },
   { id: "large", name: "Large Pizza", price: 800, img: "assets/pizza-supreme-new.jpg", desc: "Generous large sharing pizza crafted for friends and family." },
-  { id: "malai-boti", name: "Malai Boti", price: 1000, img: "assets/pizza-malai-boti.jpg", desc: "Creamy malai boti chunks, velvety white sauce drizzle and melted cheese." },
-  { id: "royal-kabab", name: "Royal Kabab", price: 1000, img: "assets/user-royal-kabab.png", cutout: true, desc: "Spiced royal kabab slices, bell peppers, onions and smoky cheese blend." },
-  { id: "crown-crust", name: "Crown Crust", price: 1100, img: "assets/hero-pizza-cutout.png", cutout: true, desc: "Signature crown-pocket crust stuffed with crispy bites and molten cheese." },
-  { id: "stuff-crust", name: "Stuff Crust", price: 1100, img: "assets/pizza-stuff-crust.jpg", desc: "Golden crust rim stuffed end-to-end with rich, stretchy mozzarella." }
+  { id: "malai-boti", name: "Malai Boti", price: 1100, img: "assets/pizza-malai-boti.jpg", desc: "Large Malai Boti pizza with creamy sauce drizzle and melted cheese." },
+  { id: "royal-kabab", name: "Royal Kabab", price: 1100, img: "assets/user-royal-kabab.png", cutout: true, desc: "Large Royal Kabab pizza with bell peppers, onions and smoky cheese blend." },
+  { id: "crown-crust", name: "Crown Crust", price: 1100, img: "assets/hero-pizza-cutout.png", cutout: true, desc: "Large Crown Crust stuffed with crispy bites and molten cheese." },
+  { id: "stuff-crust", name: "Stuff Crust", price: 1100, img: "assets/pizza-stuff-crust.jpg", desc: "Large Stuff Crust rim stuffed end-to-end with rich, stretchy mozzarella." }
 ];
 
 const PIZZA_FLAVOURS = [
@@ -106,13 +106,13 @@ const MENU_ITEMS = [
     id: "pizza-fajita-supreme",
     cat: "pizza",
     catLabel: "Pizza",
-    name: "Chicken Fajita & Supreme Pizza",
+    name: "Chicken Fajita, Supreme & A1 Special",
     img: "assets/pizza-fajita-new.jpg",
-    desc: "Select Chicken Fajita, Chicken Supreme, or A1 Special signature flavour.",
+    desc: "Select Chicken Fajita (R), Supreme (L), A1 Special (L), or Lazania/Peproni.",
     variants: [
       { label: "Fajita (M)", price: 500, img: "assets/pizza-fajita-new.jpg", cutout: false },
-      { label: "Supreme (L)", price: 800, img: "assets/pizza-supreme-new.jpg", cutout: false },
-      { label: "A1 Special", price: 1000, img: "assets/pizza-a1-special-new.jpg", cutout: false }
+      { label: "Supreme (L)", price: 1200, img: "assets/pizza-supreme-new.jpg", cutout: false },
+      { label: "A1 Special (L)", price: 1200, img: "assets/pizza-a1-special-new.jpg", cutout: false }
     ]
   },
   {
@@ -122,10 +122,10 @@ const MENU_ITEMS = [
     name: "Royal Kabab & Malai Boti Pizza",
     img: "assets/user-royal-kabab.png",
     cutout: true,
-    desc: "Spiced Royal Kabab or creamy Chicken Malai Boti topped with rich sauces.",
+    desc: "Large Royal Kabab or creamy Chicken Malai Boti topped with rich sauces.",
     variants: [
-      { label: "Royal Kabab", price: 1000, img: "assets/user-royal-kabab.png", cutout: true },
-      { label: "Malai Boti", price: 1000, img: "assets/pizza-malai-boti.jpg", cutout: false }
+      { label: "Royal Kabab (L)", price: 1100, img: "assets/user-royal-kabab.png", cutout: true },
+      { label: "Malai Boti (L)", price: 1100, img: "assets/pizza-malai-boti.jpg", cutout: false }
     ]
   },
   {
@@ -142,9 +142,9 @@ const MENU_ITEMS = [
     ]
   },
 
-  // 4 Best-Selling Burgers (Patty & Zinger matched to user's photos)
+  // 4 Best-Selling Burgers (exact prices from menu card)
   { id: "burger-patty", cat: "burgers", catLabel: "Burgers", name: "Patty Burger", price: 250, img: "assets/user-patty-burger.png", cutout: true, desc: "Classic juicy patty burger with crisp lettuce, tomato, cheese and signature sauce." },
-  { id: "burger-zinger", cat: "burgers", catLabel: "Burgers", name: "Zinger Burger", price: 300, img: "assets/hero-burger-cutout.png", cutout: true, desc: "Crunchy golden zinger fillet with creamy mayo, cheddar cheese and fresh greens." },
+  { id: "burger-zinger", cat: "burgers", catLabel: "Burgers", name: "Zinger Burger", price: 320, img: "assets/hero-burger-cutout.png", cutout: true, desc: "Crunchy golden zinger fillet with creamy mayo, cheddar cheese and fresh greens." },
   { id: "burger-boti", cat: "burgers", catLabel: "Burgers", name: "Chicken Boti Burger", price: 340, img: "assets/user-boti-burger.jpg", desc: "Spiced grilled chicken boti layered with melted cheese and sauce." },
   {
     id: "burger-signature",
@@ -172,6 +172,7 @@ const MENU_ITEMS = [
     variants: [
       { label: "1 Pc Chicken", price: 250 },
       { label: "2 Pcs Chicken", price: 440 },
+      { label: "3 Pcs Chicken", price: 660 },
       { label: "4 Pcs Chicken", price: 880 },
       { label: "5 Hot Wings", price: 380 },
       { label: "10 Hot Wings", price: 700 },
@@ -180,7 +181,7 @@ const MENU_ITEMS = [
     ]
   },
 
-  // Shawarma & Wraps (2 Compact Cards, user's Chicken Shawarma photo)
+  // Shawarma & Wraps (exact prices from menu card)
   {
     id: "shawarma-special",
     cat: "shawarma",
@@ -206,15 +207,37 @@ const MENU_ITEMS = [
     desc: "Toasted tortilla wraps packed with tender chicken, cheese and sauces.",
     variants: [
       { label: "Chicken Cheese", price: 400 },
-      { label: "Crispy Chicken", price: 450 }
+      { label: "Crispy Chicken", price: 500 }
     ]
   },
 
-  // 2 Separate Sandwiches (Chicken Sandwich & Club Sandwich matched to user's photos)
-  { id: "sandwich-chicken", cat: "more", catLabel: "Sandwiches", name: "Chicken Sandwich", price: null, img: "assets/user-chicken-sandwich.jpg", desc: "Toasted Fajita & Tikka Chicken sandwich with crisp veggies and sauces." },
-  { id: "sandwich-club", cat: "more", catLabel: "Sandwiches", name: "Club Sandwich", price: null, img: "assets/user-club-sandwich.jpeg", desc: "Triple-layer toasted Chicken Club sandwich served hot with fries and dips." },
+  // 2 Separate Sandwiches (exact Just Sandwich & With Meal prices from menu card)
+  {
+    id: "sandwich-chicken",
+    cat: "more",
+    catLabel: "Sandwiches",
+    name: "Chicken Sandwich (Fajita / Tikka)",
+    img: "assets/user-chicken-sandwich.jpg",
+    desc: "Toasted Fajita or Tikka Chicken sandwich — choose just sandwich or meal with fries & drink.",
+    variants: [
+      { label: "Fajita / Tikka", price: 400 },
+      { label: "With Meal", price: 600 }
+    ]
+  },
+  {
+    id: "sandwich-club",
+    cat: "more",
+    catLabel: "Sandwiches",
+    name: "Club Sandwich",
+    img: "assets/user-club-sandwich.jpeg",
+    desc: "Triple-layer toasted Chicken Club sandwich — choose just sandwich or meal.",
+    variants: [
+      { label: "Club Sandwich", price: 450 },
+      { label: "With Meal", price: 650 }
+    ]
+  },
 
-  // Fries & Pasta (2 Compact Cards)
+  // Fries & Pasta (exact Half/Full & Regular/Large/Family prices from menu card)
   {
     id: "fries-all",
     cat: "fries",
@@ -226,17 +249,55 @@ const MENU_ITEMS = [
       { label: "Regular", price: 200 },
       { label: "Large", price: 300 },
       { label: "Family", price: 400 },
-      { label: "Creamy (M)", price: 500 },
-      { label: "Creamy (L)", price: 700 },
-      { label: "Crispy (M)", price: 500 },
-      { label: "Crispy (L)", price: 700 }
+      { label: "Creamy (Half)", price: 500 },
+      { label: "Creamy (Full)", price: 700 },
+      { label: "Crispy (Half)", price: 500 },
+      { label: "Crispy (Full)", price: 700 }
     ]
   },
-  { id: "more-pasta", cat: "more", catLabel: "Pasta", name: "Crunchy Chicken & Creamy Pasta", price: null, img: "assets/user-pasta.jpg", desc: "Rich Creamy Pasta and Crunchy Chicken Pasta baked fresh to order." },
+  {
+    id: "more-pasta",
+    cat: "more",
+    catLabel: "Pasta",
+    name: "Crunchy Chicken & Creamy Pasta",
+    img: "assets/user-pasta.jpg",
+    desc: "Crunchy Chicken Pasta or Creamy Pasta baked fresh to order.",
+    variants: [
+      { label: "Crunchy (Half)", price: 500 },
+      { label: "Crunchy (Full)", price: 700 },
+      { label: "Creamy (Half)", price: 500 },
+      { label: "Creamy (Full)", price: 700 }
+    ]
+  },
 
-  // 2 Separate Drinks (Cola Next & Mineral Water)
-  { id: "drink-coke", cat: "more", catLabel: "Drinks", name: "Cola Next / Soft Drinks", price: null, img: "assets/user-cola-next.jpg", contain: true, bgColor: "#D60B32", desc: "Chilled Cola Next and refreshing soft drinks served cold with your meal." },
-  { id: "drink-water", cat: "more", catLabel: "Drinks", name: "Bottled Mineral Water", price: null, img: "assets/user-mineral-water.jpg", desc: "Pure chilled New Spring bottled mineral water." }
+  // 2 Separate Drinks (exact sizes & prices from menu card)
+  {
+    id: "drink-coke",
+    cat: "more",
+    catLabel: "Drinks",
+    name: "Cola Next / Soft Drinks",
+    img: "assets/user-cola-next.jpg",
+    contain: true,
+    bgColor: "#D60B32",
+    desc: "Chilled Cola Next and refreshing soft drinks served cold with your meal.",
+    variants: [
+      { label: "Reg. Drink", price: 90 },
+      { label: "500ml", price: 130 },
+      { label: "1.5 Ltr.", price: 240 }
+    ]
+  },
+  {
+    id: "drink-water",
+    cat: "more",
+    catLabel: "Drinks",
+    name: "Bottled Mineral Water",
+    img: "assets/user-mineral-water.jpg",
+    desc: "Pure chilled New Spring bottled mineral water.",
+    variants: [
+      { label: "500ml", price: 70 },
+      { label: "1.5 Ltr.", price: 140 }
+    ]
+  }
 ];
 
 const DEALS_CATALOG = {
@@ -295,7 +356,7 @@ const DEALS_CATALOG = {
       id: "deal-a1-3",
       label: "A1 Special",
       name: "A1 Deal 3",
-      price: 1450,
+      price: 1800,
       desc: "Great value A1 signature meal deal.",
       items: ["2 Zinger Burgers", "2 Boti Burgers", "2 Fries (R)", "1 Drink 1.5 Ltr"]
     },
@@ -403,7 +464,7 @@ const DEALS_CATALOG = {
       id: "deal-4in1-zg",
       label: "4-in-1 Offer",
       name: "4 Zinger Burgers",
-      price: 1100,
+      price: 1200,
       desc: "Includes 4 crispy Zinger Burgers.",
       items: ["4 × Crispy Zinger Burgers", "Fresh Lettuce & Mayo"]
     },
@@ -465,10 +526,15 @@ let selectedVariants = {
   "pizza-royal-kabab": 0,
   "pizza-crust-special": 0,
   "burger-signature": 2,
-  "crispy-wings-combo": 3,
+  "crispy-wings-combo": 4,
   "shawarma-special": 0,
   "wraps-special": 0,
-  "fries-all": 0
+  "sandwich-chicken": 0,
+  "sandwich-club": 0,
+  "fries-all": 0,
+  "more-pasta": 0,
+  "drink-coke": 0,
+  "drink-water": 0
 };
 let activeReviewIdx = 0;
 
