@@ -297,6 +297,39 @@ const MENU_ITEMS = [
       { label: "500ml", price: 70 },
       { label: "1.5 Ltr.", price: 140 }
     ]
+  },
+  {
+    id: "family-deal-crown-crust",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Crown Crust",
+    price: 2200,
+    img: "assets/family-deal-2200.jpg",
+    poster: true,
+    bgColor: "#C40507",
+    desc: "1 L Crown Crust Pizza, 10 Pc Hot Wings, 1 L Fries & 1 Cold Drink 1.5 Ltr."
+  },
+  {
+    id: "family-deal-fajita-zinger",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Fajita & Zingers",
+    price: 1800,
+    img: "assets/family-deal-1800.jpg",
+    poster: true,
+    bgColor: "#FCF3E3",
+    desc: "1 L Chicken Fajita Pizza, 2 Zinger Burgers, 1 Fries (R) & 1 Cold Drink 1.5 Ltr."
+  },
+  {
+    id: "family-deal-malai-boti",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Malai Boti",
+    price: 2000,
+    img: "assets/family-deal-2000.jpg",
+    poster: true,
+    bgColor: "#F6A600",
+    desc: "1 L Malai Boti Pizza, 1 Malai Club Sandwich, 1 Malai Boti Cheese Wrap & 1 Cold Drink 1.5 Ltr."
   }
 ];
 
@@ -820,8 +853,8 @@ function renderMenuItems() {
 
       return `
         <article class="menu-card">
-          <div class="menu-card-img ${isCutout ? "card-img-cutout" : ""}" ${item.bgColor ? `style="background:${item.bgColor};"` : ""}>
-            <img src="${cardImg}" alt="${item.name}" class="${isCutout ? "cutout-contain" : item.contain ? "drink-contain" : ""}" loading="lazy" />
+          <div class="menu-card-img ${isCutout ? "card-img-cutout" : ""} ${item.poster ? "card-img-poster" : ""}" ${item.bgColor ? `style="background:${item.bgColor};"` : ""}>
+            <img src="${cardImg}" alt="${item.name}" class="${isCutout ? "cutout-contain" : item.poster ? "poster-contain" : item.contain ? "drink-contain" : ""}" loading="lazy" />
             <span class="menu-card-cat">${item.catLabel}</span>
           </div>
           <div class="menu-card-body">
