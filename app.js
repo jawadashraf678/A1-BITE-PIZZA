@@ -270,7 +270,7 @@ const MENU_ITEMS = [
     ]
   },
 
-  // 2 Separate Drinks (exact sizes & prices from menu card)
+  // 2 Separate Drinks (updated prices & sizes)
   {
     id: "drink-coke",
     cat: "more",
@@ -281,9 +281,10 @@ const MENU_ITEMS = [
     bgColor: "#D60B32",
     desc: "Chilled Cola Next and refreshing soft drinks served cold with your meal.",
     variants: [
-      { label: "Reg. Drink", price: 90 },
-      { label: "500ml", price: 130 },
-      { label: "1.5 Ltr.", price: 240 }
+      { label: "Reg. Drink", price: 80 },
+      { label: "Half Ltr.", price: 100 },
+      { label: "1 Ltr.", price: 150 },
+      { label: "1.5 Ltr.", price: 200 }
     ]
   },
   {
@@ -294,8 +295,8 @@ const MENU_ITEMS = [
     img: "assets/user-mineral-water.jpg",
     desc: "Pure chilled New Spring bottled mineral water.",
     variants: [
-      { label: "500ml", price: 70 },
-      { label: "1.5 Ltr.", price: 140 }
+      { label: "Half Ltr.", price: 60 },
+      { label: "1.5 Ltr.", price: 100 }
     ]
   },
   {
