@@ -521,6 +521,179 @@ const DEALS_CATALOG = {
   ]
 };
 
+const POSTER_DEALS = [
+  {
+    id: "poster-wednesday-1500",
+    cat: "daily",
+    catLabel: "Wednesday Deal",
+    name: "Wednesday Deal of the Day",
+    price: 1500,
+    img: "assets/deal-wednesday-1500.jpg",
+    bgColor: "#2C0327",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Zinger Roll", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-tuesday-1500",
+    cat: "daily",
+    catLabel: "Tuesday Deal",
+    name: "Tuesday Deal of the Day",
+    price: 1500,
+    img: "assets/deal-tuesday-1500.jpg",
+    bgColor: "#1B0407",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Ch. Chapli Kabab Burger", "1 Chicken Chest Piece", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-sunday-1450",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day",
+    price: 1450,
+    img: "assets/deal-sunday-1450.jpg",
+    bgColor: "#2C0B5A",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Zinger Roll", "1 Pc Chicken Drumstick", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-wednesday-1100",
+    cat: "daily",
+    catLabel: "Wednesday Deal",
+    name: "Wednesday Special Deal",
+    price: 1100,
+    img: "assets/deal-wednesday-1100.jpg",
+    bgColor: "#332200",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-wednesday-1850",
+    cat: "daily",
+    catLabel: "Wednesday Mega",
+    name: "Wednesday Mega Deal of the Day",
+    price: 1850,
+    img: "assets/deal-wednesday-1850.jpg",
+    bgColor: "#2A063B",
+    items: ["1 Small Pizza", "1 Zinger Burger", "2 Pc Leg Broast", "1 Half Pizza Fries", "1 Dinner Roll", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-double-trouble-950",
+    cat: "daily",
+    catLabel: "Special Deal",
+    name: "Double Trouble Burger Deal",
+    price: 950,
+    img: "assets/deal-double-trouble-950.jpg",
+    bgColor: "#191A1D",
+    items: ["2 Zinger Burgers", "Fries", "2 Drinks (345 ml)"]
+  },
+  {
+    id: "poster-special-offer-2-1200",
+    cat: "daily",
+    catLabel: "Special Offer",
+    name: "Special Offer — Deal 2",
+    price: 1200,
+    img: "assets/deal-special-offer-2-1200.jpg",
+    bgColor: "#FFF9EE",
+    items: ["1 Zinger Burger", "1 Chief Burger", "1 Patty Burger", "1 Half Fries", "1 Drink Half"]
+  },
+  {
+    id: "poster-crown-crust-1100",
+    cat: "daily",
+    catLabel: "Special Offer",
+    name: "Large Crown Crust Pizza Offer",
+    price: 1100,
+    img: "assets/deal-crown-crust-1100.jpg",
+    bgColor: "#191A1D",
+    items: ["1 Large Crown Crust Pizza (Special Offer)"]
+  },
+  {
+    id: "poster-special-1850",
+    cat: "daily",
+    catLabel: "Special Deal",
+    name: "Twin Large Pizza Special Deal",
+    price: 1850,
+    img: "assets/deal-special-1850.jpg",
+    bgColor: "#FBF7EE",
+    items: ["1 L Crown Crust Pizza", "1 L Chicken Fajita Pizza"]
+  },
+  {
+    id: "poster-family-1800",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Fajita & Zingers",
+    price: 1800,
+    img: "assets/family-deal-1800.jpg",
+    bgColor: "#FCF3E3",
+    items: ["1 L Chicken Fajita Pizza", "2 Zinger Burgers", "1 Fries (R)", "1 Cold Drink 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-2000-malai",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Malai Boti",
+    price: 2000,
+    img: "assets/deal-family-2000-malai.jpg",
+    bgColor: "#F6A600",
+    items: ["1 L Malai Boti Pizza", "1 Malai Club Sandwich", "1 Malai Boti Cheese Wrap", "1 Cold Drink 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-2200",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Crown Crust",
+    price: 2200,
+    img: "assets/family-deal-2200.jpg",
+    bgColor: "#C40507",
+    items: ["1 L Crown Crust Pizza", "10 Pc Hot Wings", "1 L Fries", "1 Cold Drink 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-2300",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — A1 Special",
+    price: 2300,
+    img: "assets/deal-family-2300.jpg",
+    bgColor: "#EA6A00",
+    items: ["1 L A1 Special Crust", "1 Crispy Wrap Roll", "10 Pc Nuggets", "1 L Fries", "1 Cold Drink 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-2-2500",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 — Deal 2 (4 Medium Pizzas)",
+    price: 2500,
+    img: "assets/deal-family-2-2500.jpg",
+    bgColor: "#A7060C",
+    items: ["1 M Tikka Pizza", "1 M Fajita Pizza", "1 M Crown Crust Pizza", "1 M Hot & Spicy Pizza", "2 Soft Drinks 1 Ltr"]
+  },
+  {
+    id: "poster-family-4000-red",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — 4 Large Pizza Feast",
+    price: 4000,
+    img: "assets/deal-family-4000-red.jpg",
+    bgColor: "#BA090B",
+    items: ["1 L Chicken Fajita Pizza", "1 L Lasagna Pizza", "1 L Royal Kabab Pizza", "1 L Chicken Tikka Pizza", "2 Soft Drinks 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-4000-cream",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Party Pizza Edition",
+    price: 4000,
+    img: "assets/deal-family-4000-cream.jpg",
+    bgColor: "#FAF4E4",
+    items: ["1 L Chicken Fajita Pizza", "1 L Lasagna Pizza", "1 L Royal Kabab Pizza", "1 L Chicken Tikka Pizza", "2 Soft Drinks 1.5 Ltr"]
+  },
+  {
+    id: "poster-family-4500",
+    cat: "family",
+    catLabel: "Family 4 in 1",
+    name: "Family 4 in 1 Deal — Royal Gathering",
+    price: 4500,
+    img: "assets/deal-family-4500.jpg",
+    bgColor: "#1D1B22",
+    items: ["1 L A1 Special Pizza", "1 L Crown Crust Pizza", "1 L Malai Boti Pizza", "1 L Chicken Fajita Pizza", "2 Soft Drinks 1.5 Ltr"]
+  }
+];
+
 const REVIEWS = [
   {
     heading: "Delicious Food!",
@@ -546,10 +719,32 @@ const REVIEWS = [
 ];
 
 /* --------------------------------------------------------------------------
-   2. STATE
+   2. STATE (Shared Cart Across Pages via localStorage)
    -------------------------------------------------------------------------- */
-let cart = [];
+const CART_STORAGE_KEY = "a1bite_cart_v1";
+
+function loadCart() {
+  try {
+    const raw = localStorage.getItem(CART_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveCart() {
+  try {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+  } catch {
+    // Ignore storage quota / private mode issues
+  }
+}
+
+let cart = loadCart();
 let activeDealCat = "student";
+let activePosterCat = "all";
 let activeMenuCat = "all";
 let selectedPizzaSize = PIZZA_SIZES[1]; // Default: Medium Pizza (Rs. 500)
 let selectedPizzaFlavour = PIZZA_FLAVOURS[0].name; // Default: Chicken Tikka
@@ -594,8 +789,10 @@ function addToCart(item) {
   } else {
     cart.push({ ...item, qty: 1 });
   }
+  saveCart();
   updateCartUI();
   renderDeals();
+  renderPosterDeals();
   renderMenuItems();
   showToast(`Added "${item.name}" to your cart!`);
 }
@@ -607,8 +804,10 @@ function updateQty(id, delta) {
   if (cart[idx].qty <= 0) {
     cart.splice(idx, 1);
   }
+  saveCart();
   updateCartUI();
   renderDeals();
+  renderPosterDeals();
   renderMenuItems();
 }
 
@@ -698,6 +897,7 @@ function updateCartUI() {
 function renderCategories() {
   const track = document.getElementById("categoryMarqueeTrack");
   const quickPills = document.getElementById("categoryQuickPills");
+  if (!track || !quickPills) return;
 
   const cardHTML = (cat) => `
     <div class="category-tile" data-jump-cat="${cat.tabTarget || cat.id}" role="button" tabindex="0">
@@ -751,6 +951,7 @@ function renderPizzaBuilder() {
 
 function renderDeals() {
   const grid = document.getElementById("dealsGrid");
+  if (!grid) return;
   const deals = DEALS_CATALOG[activeDealCat] || [];
 
   grid.innerHTML = deals
@@ -791,11 +992,62 @@ function renderDeals() {
     .join("");
 }
 
+function renderPosterDeals() {
+  const grid = document.getElementById("posterDealsGrid");
+  if (!grid) return;
+
+  const filtered =
+    activePosterCat === "all"
+      ? POSTER_DEALS
+      : POSTER_DEALS.filter((deal) => deal.cat === activePosterCat);
+
+  grid.innerHTML = filtered
+    .map((deal) => {
+      const qty = getCartQty(deal.id);
+      const actionHTML =
+        qty > 0
+          ? `<div class="qty-control poster-qty-control">
+               <button type="button" class="qty-btn" data-dec-id="${deal.id}">−</button>
+               <span>${qty} in Cart</span>
+               <button type="button" class="qty-btn" data-inc-id="${deal.id}">+</button>
+             </div>`
+          : `<button type="button" class="add-btn add-btn-crimson" data-add-poster="${deal.id}">
+               <span>Add Deal to Cart</span>
+               <span>+</span>
+             </button>`;
+
+      return `
+        <article class="poster-deal-card">
+          <div class="poster-deal-media" style="background:${deal.bgColor || "#1D0508"};">
+            <img src="${deal.img}" alt="${deal.name}" loading="lazy" />
+          </div>
+          <div class="poster-deal-body">
+            <div>
+              <span class="deal-cat-label">${deal.catLabel}</span>
+              <div class="poster-deal-top">
+                <h3>${deal.name}</h3>
+                <span class="poster-deal-price">${formatRs(deal.price)}</span>
+              </div>
+              <ul class="poster-deal-items">
+                ${deal.items.map((it) => `<li>${it}</li>`).join("")}
+              </ul>
+            </div>
+            <div class="card-action-row">${actionHTML}</div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
 function renderMenuItems() {
   const builderPanel = document.getElementById("pizzaBuilderPanel");
   const grid = document.getElementById("menuCardsGrid");
+  if (!grid) return;
 
-  builderPanel.style.display = activeMenuCat === "all" || activeMenuCat === "pizza" ? "grid" : "none";
+  if (builderPanel) {
+    builderPanel.style.display = activeMenuCat === "all" || activeMenuCat === "pizza" ? "grid" : "none";
+  }
 
   const filtered = activeMenuCat === "all" ? MENU_ITEMS : MENU_ITEMS.filter((item) => item.cat === activeMenuCat);
 
@@ -949,8 +1201,20 @@ function buildWhatsAppOrderText(name, phone, address, notes) {
    6. EVENT LISTENERS & SCROLL ANIMATIONS
    -------------------------------------------------------------------------- */
 document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const urlDealCat = params.get("cat");
+  if (urlDealCat && DEALS_CATALOG[urlDealCat]) {
+    activeDealCat = urlDealCat;
+    document.querySelectorAll(".deal-tab").forEach((t) => {
+      const match = t.dataset.dealCat === urlDealCat;
+      t.classList.toggle("active", match);
+      t.setAttribute("aria-selected", String(match));
+    });
+  }
+
   renderCategories();
   renderPizzaBuilder();
+  renderPosterDeals();
   renderDeals();
   renderMenuItems();
   renderReviews();
@@ -984,14 +1248,17 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("cartBackdrop").addEventListener("click", closeCart);
 
   // Add Custom Pizza from Builder
-  document.getElementById("addCustomPizzaBtn").addEventListener("click", () => {
-    const id = `pizza-${selectedPizzaSize.id}`;
-    addToCart({
-      id,
-      name: selectedPizzaSize.name,
-      price: selectedPizzaSize.price
+  const addCustomPizzaBtn = document.getElementById("addCustomPizzaBtn");
+  if (addCustomPizzaBtn) {
+    addCustomPizzaBtn.addEventListener("click", () => {
+      const id = `pizza-${selectedPizzaSize.id}`;
+      addToCart({
+        id,
+        name: selectedPizzaSize.name,
+        price: selectedPizzaSize.price
+      });
     });
-  });
+  }
 
   // Delegated Clicks (Categories, Pizza Builder, Deals, Menu, Cart)
   document.addEventListener("click", (e) => {
@@ -1034,6 +1301,23 @@ document.addEventListener("DOMContentLoaded", () => {
       activeDealCat = dealTab.dataset.dealCat;
       document.querySelectorAll(".deal-tab").forEach((t) => t.classList.toggle("active", t === dealTab));
       renderDeals();
+      return;
+    }
+
+    // Poster Deal Filter Tab Click
+    const posterTab = e.target.closest(".poster-tab");
+    if (posterTab) {
+      activePosterCat = posterTab.dataset.posterCat;
+      document.querySelectorAll(".poster-tab").forEach((t) => t.classList.toggle("active", t === posterTab));
+      renderPosterDeals();
+      return;
+    }
+
+    // Add Poster Deal to Cart
+    const addPosterBtn = e.target.closest("[data-add-poster]");
+    if (addPosterBtn) {
+      const deal = POSTER_DEALS.find((d) => d.id === addPosterBtn.dataset.addPoster);
+      if (deal) addToCart({ id: deal.id, name: deal.name, price: deal.price });
       return;
     }
 
@@ -1301,7 +1585,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .forEach((el) => observer.observe(el));
 
   // Trigger hero words immediately on load
-  document.querySelectorAll(".hero-section .word-split-ready").forEach((el) => {
+    document.querySelectorAll(".hero-section .word-split-ready, .deals-hero-section .word-split-ready").forEach((el) => {
     requestAnimationFrame(() => el.classList.add("in-view"));
   });
 
@@ -1357,7 +1641,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // ------------------------------------------------------------------------
   if (!("ontouchstart" in window)) {
     document.addEventListener("mousemove", (e) => {
-      const card = e.target.closest(".menu-card, .deal-item-card, .why-card");
+      const card = e.target.closest(".menu-card, .deal-item-card, .poster-deal-card, .why-card");
       if (!card) return;
       const rect = card.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
@@ -1367,7 +1651,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.addEventListener(
       "mouseout",
       (e) => {
-        const card = e.target.closest(".menu-card, .deal-item-card, .why-card");
+        const card = e.target.closest(".menu-card, .deal-item-card, .poster-deal-card, .why-card");
         if (card && !card.contains(e.relatedTarget)) {
           card.style.transform = "";
         }
