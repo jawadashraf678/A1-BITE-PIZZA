@@ -341,6 +341,9 @@ const DEALS_CATALOG = {
       label: "Student Deal",
       name: "Student Deal 1",
       price: 470,
+      img: "assets/deal-drop-student-470.jpg",
+      posterMedia: true,
+      bgColor: "#241911",
       desc: "Value combo deal made for student cravings.",
       items: ["1 Zinger Burger", "1 Fries (R)", "1 Reg. Drink"]
     },
@@ -349,6 +352,7 @@ const DEALS_CATALOG = {
       label: "Student Deal",
       name: "Student Deal 2",
       price: 900,
+      img: "assets/combo-st-2.jpg",
       desc: "Bigger student meal combo for friends.",
       items: ["1 Zinger Burger", "1 Small Pizza (R)", "1 Fries (R)", "1 Drink 500ml"]
     },
@@ -357,6 +361,7 @@ const DEALS_CATALOG = {
       label: "Student Deal",
       name: "Student Deal 3",
       price: 1250,
+      img: "assets/combo-st-3.jpg",
       desc: "Sharing student combo packed with favourites.",
       items: ["1 Zinger Burger", "1 Small Pizza (R)", "2 Chicken Pcs", "1 Fries (R)", "1 Drink 500ml"]
     },
@@ -365,6 +370,7 @@ const DEALS_CATALOG = {
       label: "Student Deal",
       name: "Student Deal 4",
       price: 1900,
+      img: "assets/combo-st-4.jpg",
       desc: "Mega student group combo feast.",
       items: ["2 Zinger Burgers", "2 Small Pizzas (R)", "1 Fries (R)", "5 Hot Wings", "1 Drink 1.5 Ltr"]
     }
@@ -375,6 +381,7 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 1",
       price: 1650,
+      img: "assets/combo-a1-1.jpg",
       desc: "A1 Bite signature family & friends special combo.",
       items: ["1 Crown Crust (M)", "1 Malai Boti (M)", "1 Drink 1.5 Ltr"]
     },
@@ -383,6 +390,7 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 2",
       price: 1700,
+      img: "assets/combo-a1-2.jpg",
       desc: "Specially prepared A1 combo deal.",
       items: ["1 Crown Crust (M)", "2 Zinger Burgers", "1 Fries (R)", "1 Drink 1.5 Ltr"]
     },
@@ -391,6 +399,7 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 3",
       price: 1800,
+      img: "assets/combo-a1-3.jpg",
       desc: "Great value A1 signature meal deal.",
       items: ["2 Zinger Burgers", "2 Boti Burgers", "2 Fries (R)", "1 Drink 1.5 Ltr"]
     },
@@ -399,6 +408,9 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 4",
       price: 1900,
+      img: "assets/deal-big-bite-combo-1900.jpg",
+      posterMedia: true,
+      bgColor: "#D12E00",
       desc: "Generous A1 Bite special combo feast.",
       items: ["2 Chicken Shawarmas", "3 Zinger Burgers", "2 Fries (R)", "1 Drink 1.5 Ltr"]
     },
@@ -407,6 +419,9 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 5",
       price: 1850,
+      img: "assets/deal-crunch-bite-1850.jpg",
+      posterMedia: true,
+      bgColor: "#B71C04",
       desc: "Packed A1 Bite favourites combo.",
       items: ["1 Royal Kabab (M)", "2 Chicken Pcs", "2 Zinger Burgers", "1 Drink 1.5 Ltr"]
     },
@@ -415,6 +430,9 @@ const DEALS_CATALOG = {
       label: "A1 Special",
       name: "A1 Deal 6",
       price: 2200,
+      img: "assets/deal-ultimate-pizza-2200.jpg",
+      posterMedia: true,
+      bgColor: "#3D4442",
       desc: "Grand A1 Bite feast for family gatherings.",
       items: ["1 Royal Kabab (M)", "1 Malai Boti (M)", "1 Fajita (M)", "1 Drink 1.5 Ltr"]
     }
@@ -425,6 +443,7 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 1",
       price: 1190,
+      img: "assets/combo-cr-1.jpg",
       desc: "Crispy chicken & fast-food combo deal.",
       items: ["2 Zinger Burgers", "5 Hot Wings", "1 Reg Fries", "1 Half Drink"]
     },
@@ -433,6 +452,7 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 2",
       price: 1250,
+      img: "assets/combo-cr-2.jpg",
       desc: "Golden crispy favourites combo.",
       items: ["1 Zinger Burger", "1 Zinger Wrap", "5 Hot Wings", "1 Reg Fries", "1 Half Drink"]
     },
@@ -441,6 +461,9 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 3",
       price: 1450,
+      img: "assets/deal-drop-combo-1450.jpg",
+      posterMedia: true,
+      bgColor: "#1A120E",
       desc: "Extra-crispy combo meal for sharing.",
       items: ["1 Zinger Burger", "2 Small Pizzas (R)", "2 Chicken Pcs", "1 Reg Fries", "1 Half Drink"]
     },
@@ -449,6 +472,9 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 4",
       price: 1590,
+      img: "assets/deal-drop-feast-1590.jpg",
+      posterMedia: true,
+      bgColor: "#2D231B",
       desc: "Loaded crispy platter combo.",
       items: ["2 Small Pizzas (R)", "5 Hot Wings", "1 Half Pasta", "1 Half Drink"]
     },
@@ -457,6 +483,7 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 5",
       price: 1990,
+      img: "assets/combo-cr-5.jpg",
       desc: "Family-friendly crispy deal feast.",
       items: ["1 Medium Pizza (R)", "2 Zinger Burgers", "5 Hot Wings", "1 Reg Fries", "1 1.5 Ltr Drink"]
     },
@@ -465,6 +492,7 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 6",
       price: 2490,
+      img: "assets/combo-cr-6.jpg",
       desc: "Party-sized crispy chicken & favourites.",
       items: ["1 Medium Pizza (R)", "1 Small Pizza (R)", "2 Zinger Burgers", "3 Chicken Pcs", "1 Reg Fries", "1 1.5 Ltr Drink"]
     },
@@ -473,6 +501,7 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 7",
       price: 2690,
+      img: "assets/combo-cr-7.jpg",
       desc: "Mega crispy gathering combo.",
       items: ["5 Chicken Pcs", "10 Hot Wings", "10 Nuggets", "1 Large Fries", "1 1.5 Ltr Drink"]
     },
@@ -481,6 +510,9 @@ const DEALS_CATALOG = {
       label: "Crispy Deal",
       name: "Crispy Deal 8",
       price: 3190,
+      img: "assets/deal-drop-feast-3190.jpg",
+      posterMedia: true,
+      bgColor: "#FAF7F2",
       desc: "Ultimate Crispy Deal 8 super feast.",
       items: ["1 Large Pizza (R)", "1 Large Pasta", "2 Zinger Burgers", "3 Chicken Pcs", "1 Large Fries", "1 1.5 Ltr Drink"]
     }
@@ -491,6 +523,7 @@ const DEALS_CATALOG = {
       label: "4-in-1 Offer",
       name: "4 Chicken Shawarma",
       price: 900,
+      img: "assets/combo-4in1-sh.jpg",
       desc: "Includes 4 freshly grilled Chicken Shawarmas.",
       items: ["4 × Chicken Shawarmas", "Fresh Garlic & Chili Sauces"]
     },
@@ -499,6 +532,7 @@ const DEALS_CATALOG = {
       label: "4-in-1 Offer",
       name: "4 Zinger Burgers",
       price: 1200,
+      img: "assets/combo-4in1-zg.jpg",
       desc: "Includes 4 crispy Zinger Burgers.",
       items: ["4 × Crispy Zinger Burgers", "Fresh Lettuce & Mayo"]
     },
@@ -507,6 +541,7 @@ const DEALS_CATALOG = {
       label: "4-in-1 Offer",
       name: "4 Boti Burgers",
       price: 1260,
+      img: "assets/combo-4in1-bt.jpg",
       desc: "Includes 4 flavourful Chicken Boti Burgers.",
       items: ["4 × Chicken Boti Burgers", "Signature Cheese & Sauce"]
     },
@@ -515,6 +550,7 @@ const DEALS_CATALOG = {
       label: "4-in-1 Offer",
       name: "4 Chief Burgers",
       price: 1500,
+      img: "assets/zinger-burger.jpg",
       desc: "Includes 4 loaded Chief Burgers.",
       items: ["4 × Loaded Chief Burgers", "Rich Sauce & Veggies"]
     }
@@ -1802,21 +1838,30 @@ function renderDeals() {
 
       return `
         <article class="deal-item-card" tabindex="0">
-          <div>
-            <span class="deal-cat-label">${deal.label}</span>
-            <div class="deal-card-top">
-              <h4>${deal.name}</h4>
-              <span class="deal-price-tag">${formatRs(deal.price)}</span>
+          ${
+            deal.img
+              ? `<div class="deal-card-media ${deal.posterMedia ? "deal-card-media-contain" : ""}" ${deal.bgColor ? `style="background:${deal.bgColor};"` : ""}>
+                   <img src="${deal.img}" alt="${deal.name}" loading="lazy" />
+                 </div>`
+              : ""
+          }
+          <div class="deal-card-body">
+            <div>
+              <span class="deal-cat-label">${deal.label}</span>
+              <div class="deal-card-top">
+                <h4>${deal.name}</h4>
+                <span class="deal-price-tag">${formatRs(deal.price)}</span>
+              </div>
+              <p class="deal-item-desc">${deal.desc}</p>
+              <span class="deal-hover-hint">Hover / Tap to see included items ↓</span>
+              <div class="deal-items-reveal">
+                <ul class="deal-items-list">
+                  ${(deal.items || []).map((it) => `<li>${it}</li>`).join("")}
+                </ul>
+              </div>
             </div>
-            <p class="deal-item-desc">${deal.desc}</p>
-            <span class="deal-hover-hint">Hover / Tap to see included items ↓</span>
-            <div class="deal-items-reveal">
-              <ul class="deal-items-list">
-                ${(deal.items || []).map((it) => `<li>${it}</li>`).join("")}
-              </ul>
-            </div>
+            <div class="card-action-row">${actionHTML}</div>
           </div>
-          <div class="card-action-row">${actionHTML}</div>
         </article>
       `;
     })
