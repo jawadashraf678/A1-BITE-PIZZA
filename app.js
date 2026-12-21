@@ -691,6 +691,146 @@ const POSTER_DEALS = [
     img: "assets/deal-family-4500.jpg",
     bgColor: "#1D1B22",
     items: ["1 L A1 Special Pizza", "1 L Crown Crust Pizza", "1 L Malai Boti Pizza", "1 L Chicken Fajita Pizza", "2 Soft Drinks 1.5 Ltr"]
+  },
+  {
+    id: "poster-friday-1400",
+    cat: "daily",
+    catLabel: "Friday Deal",
+    name: "Friday Deal of the Day — Broast Feast",
+    price: 1400,
+    img: "assets/deal-friday-1400.jpg",
+    bgColor: "#0E2D16",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Qtr Chest Broast", "1 Dinner Roll", "1 Coleslaw", "With Fries"]
+  },
+  {
+    id: "poster-saturday-1350",
+    cat: "daily",
+    catLabel: "Saturday Deal",
+    name: "Saturday Deal of the Day — Double Burger",
+    price: 1350,
+    img: "assets/deal-saturday-1350.jpg",
+    bgColor: "#5E2302",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Patty Burger", "1 Chicken Chest Piece", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-friday-1100-wings2",
+    cat: "daily",
+    catLabel: "Friday Deal",
+    name: "Friday Deal of the Day — Value Combo",
+    price: 1100,
+    img: "assets/deal-friday-1100-wings2.jpg",
+    bgColor: "#F5B800",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "With Fries", "2 Reg Cola Next"]
+  },
+  {
+    id: "poster-sunday-1350-qeema",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day — Qeema Roll Combo",
+    price: 1350,
+    img: "assets/deal-sunday-1350-qeema.jpg",
+    bgColor: "#48039B",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Chicken Qeema Roll", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-pizza-trio-1600",
+    cat: "family",
+    catLabel: "Pizza Trio Deal",
+    name: "A1 Bite Pizza Trio (S + M + L)",
+    price: 1600,
+    img: "assets/deal-pizza-trio-1600.jpg",
+    bgColor: "#0E2D16",
+    items: ["1 Small Pizza", "1 Medium Pizza", "1 Large Pizza", "1 L Cola Next"]
+  },
+  {
+    id: "poster-friday-1100-broast",
+    cat: "daily",
+    catLabel: "Friday Deal",
+    name: "Friday Deal of the Day — Chest Broast",
+    price: 1100,
+    img: "assets/deal-friday-1100-broast.jpg",
+    bgColor: "#141414",
+    items: ["1 Small Pizza", "1 Qtr Chest Broast", "1 Zinger Burger", "1 Dinner Roll & Coleslaw", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-sunday-1250-zingers",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day — 3 Zingers",
+    price: 1250,
+    img: "assets/deal-sunday-1250-zingers.jpg",
+    bgColor: "#4D0206",
+    items: ["3 Zinger Burgers", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-110-family-2499",
+    cat: "family",
+    catLabel: "Big Family Deal",
+    name: "Deal 110 — Big Family Deal",
+    price: 2499,
+    img: "assets/deal-110-family-2499.jpg",
+    bgColor: "#240238",
+    items: ["1 Large Pizza", "4 Zinger Burgers", "2 Fries", "1.5 L Cola Next"]
+  },
+  {
+    id: "poster-saturday-1250",
+    cat: "daily",
+    catLabel: "Saturday Deal",
+    name: "Saturday Deal of the Day — Classic",
+    price: 1250,
+    img: "assets/deal-saturday-1250.jpg",
+    bgColor: "#041664",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Patty Burger", "1 Chicken Chest Piece", "With Fries"]
+  },
+  {
+    id: "poster-wednesday-1500-wings",
+    cat: "daily",
+    catLabel: "Wednesday Deal",
+    name: "Wednesday Deal of the Day — Crispy Wings",
+    price: 1500,
+    img: "assets/deal-wednesday-1500-wings.jpg",
+    bgColor: "#7E4800",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Mayo Zinger Roll", "3 Pcs Crispy Wings", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-tuesday-1100",
+    cat: "daily",
+    catLabel: "Tuesday Deal",
+    name: "Tuesday Deal of the Day — Drumstick",
+    price: 1100,
+    img: "assets/deal-tuesday-1100.jpg",
+    bgColor: "#041E6B",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Pc Chicken Drumstick", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-large-pizza-800",
+    cat: "daily",
+    catLabel: "Special Offer",
+    name: "Large Pizza Special Offer",
+    price: 800,
+    img: "assets/deal-large-pizza-800.jpg",
+    bgColor: "#141414",
+    items: ["1 Large Pizza (Special Offer)"]
+  },
+  {
+    id: "poster-saturday-1450",
+    cat: "daily",
+    catLabel: "Saturday Deal",
+    name: "Saturday Deal of the Day — 2 Zingers & Wings",
+    price: 1450,
+    img: "assets/deal-saturday-1450.jpg",
+    bgColor: "#3A0104",
+    items: ["1 Small Pizza", "2 Zinger Burgers", "2 Pcs Crispy Chicken Wings", "Served With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-sunday-1400-qeema",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day — Special Feast",
+    price: 1400,
+    img: "assets/deal-sunday-1400-qeema.jpg",
+    bgColor: "#040846",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Chicken Qeema Roll", "With Fries", "1 L Cola Next"]
   }
 ];
 
