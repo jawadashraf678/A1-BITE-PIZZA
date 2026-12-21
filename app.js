@@ -831,6 +831,156 @@ const POSTER_DEALS = [
     img: "assets/deal-sunday-1400-qeema.jpg",
     bgColor: "#040846",
     items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Chicken Qeema Roll", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-malai-boti-1100",
+    cat: "daily",
+    catLabel: "Special Offer",
+    name: "Malai Boti Large Pizza Offer",
+    price: 1100,
+    img: "assets/deal-malai-boti-1100.jpg",
+    bgColor: "#26282A",
+    items: ["1 Large Malai Boti Pizza (Was Rs. 1,400)"]
+  },
+  {
+    id: "poster-thursday-1200",
+    cat: "daily",
+    catLabel: "Thursday Deal",
+    name: "Thursday Deal of the Day — 3 Zingers",
+    price: 1200,
+    img: "assets/deal-thursday-1200.jpg",
+    bgColor: "#530464",
+    items: ["3 Zinger Burgers", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-sunday-1600",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day — Pizza Fries Feast",
+    price: 1600,
+    img: "assets/deal-sunday-1600.jpg",
+    bgColor: "#330221",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Pizza Fries (Half)", "1 Pcs Chicken Drumstick", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-thursday-1300",
+    cat: "daily",
+    catLabel: "Thursday Deal",
+    name: "Thursday Deal of the Day — Masala Fries & Drumsticks",
+    price: 1300,
+    img: "assets/deal-thursday-1300.jpg",
+    bgColor: "#270405",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Half Masala Fries", "2 Pc Chicken Drumsticks", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-tuesday-1100-red",
+    cat: "daily",
+    catLabel: "Tuesday Deal",
+    name: "Tuesday Deal of the Day — Classic Broast",
+    price: 1100,
+    img: "assets/deal-tuesday-1100-red.jpg",
+    bgColor: "#8A0505",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Pc Chicken Drumstick", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-saturday-1500",
+    cat: "daily",
+    catLabel: "Saturday Deal",
+    name: "Saturday Deal of the Day — Chapli Kabab & Zinger",
+    price: 1500,
+    img: "assets/deal-saturday-1500.jpg",
+    bgColor: "#A66A12",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chapli Kabab Burger", "1 Crispy Chest Piece", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-friday-1500",
+    cat: "daily",
+    catLabel: "Friday Deal",
+    name: "Friday Deal of the Day — Mega Broast",
+    price: 1500,
+    img: "assets/deal-friday-1500.jpg",
+    bgColor: "#042E0B",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Qtr Chest Broast", "1 Dinner Roll", "1 Coleslaw", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-tuesday-1100-white",
+    cat: "daily",
+    catLabel: "Tuesday Deal",
+    name: "Tuesday Deal of the Day — 1 L Cola Combo",
+    price: 1100,
+    img: "assets/deal-tuesday-1100-white.jpg",
+    bgColor: "#E4E4E4",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Pc Chicken Drumstick", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-wednesday-1450",
+    cat: "daily",
+    catLabel: "Wednesday Deal",
+    name: "Wednesday Deal of the Day — Mayo Roll & Wings",
+    price: 1450,
+    img: "assets/deal-wednesday-1450.jpg",
+    bgColor: "#06043A",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Zinger Mayo Roll", "3 Pcs Crispy Wings", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-sunday-1350-zingers",
+    cat: "daily",
+    catLabel: "Sunday Deal",
+    name: "Sunday Deal of the Day — Double Zinger",
+    price: 1350,
+    img: "assets/deal-sunday-1350-zingers.jpg",
+    bgColor: "#630203",
+    items: ["1 Small Pizza", "2 Zinger Burgers", "1 Pc Drumsticks", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-saturday-1100",
+    cat: "daily",
+    catLabel: "Saturday Deal",
+    name: "Saturday Deal of the Day — 2 Small Pizzas",
+    price: 1100,
+    img: "assets/deal-saturday-1100.jpg",
+    bgColor: "#530205",
+    items: ["2 Small Pizzas", "1 Zinger Burger", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-tuesday-1100-dark",
+    cat: "daily",
+    catLabel: "Tuesday Deal",
+    name: "Tuesday Deal of the Day — Midnight Special",
+    price: 1100,
+    img: "assets/deal-tuesday-1100-dark.jpg",
+    bgColor: "#0B0B0D",
+    items: ["1 Small Pizza", "1 Zinger Burger", "1 Chicken Chest Piece", "1 Pcs Chicken Drumstick", "With Fries", "1 Half L Cola Next"]
+  },
+  {
+    id: "poster-family-burgers-shawarma-2000",
+    cat: "family",
+    catLabel: "Family Combo",
+    name: "A1 Bite Family Mega Combo (Burgers & Shawarma)",
+    price: 2000,
+    img: "assets/deal-family-burgers-shawarma-2000.jpg",
+    bgColor: "#140404",
+    items: ["2 Boti Burgers", "2 Zinger Burgers", "2 Chicken Shawarmas", "Fries", "Drink 1.5 L"]
+  },
+  {
+    id: "poster-monday-1700",
+    cat: "daily",
+    catLabel: "Monday Deal",
+    name: "Monday Deal of the Day — Full Feast",
+    price: 1700,
+    img: "assets/deal-monday-1700.jpg",
+    bgColor: "#1E0505",
+    items: ["1 Small Pizza", "1 Qtr Leg Broast", "1 Zinger Burger", "1 Zinger Roll", "1 Dinner Roll", "1 Coleslaw", "With Fries", "1 L Cola Next"]
+  },
+  {
+    id: "poster-takeaway-850",
+    cat: "daily",
+    catLabel: "Take Away Deal",
+    name: "Take Away Double Crunch Deal",
+    price: 850,
+    img: "assets/deal-takeaway-850.jpg",
+    bgColor: "#1D0A06",
+    items: ["2 Crispy Zinger Burgers", "Fries", "Cola Next Drink"]
   }
 ];
 
