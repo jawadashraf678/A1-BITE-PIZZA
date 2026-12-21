@@ -1415,6 +1415,105 @@ const DROPDOWN_DEALS = [
     img: "assets/deal-drop-cheese-rolls-1350.jpg",
     bgColor: "#48021D",
     items: ["4 Cheese Rolls", "5 Spicy Hot Wings", "1 Fries", "2 Drinks"]
+  },
+  {
+    id: "drop-bigger-bites-999",
+    catLabel: "Bigger Bites",
+    name: "Bigger Bites Smaller Price Deal",
+    price: 999,
+    img: "assets/deal-drop-bigger-bites-999.jpg",
+    bgColor: "#2C0A02",
+    items: ["1 Zinger Burger", "1 Small Pizza (Supreme, Fajita, Tikka or Mughlai)", "5 Nuggets", "500 ml Drink"]
+  },
+  {
+    id: "drop-2zingers-2pc-1200",
+    catLabel: "Combo Deal",
+    name: "2 Zingers, 2 Chicken Pc & 2 Drinks",
+    price: 1200,
+    img: "assets/deal-drop-2zingers-2pc-1200.jpg",
+    bgColor: "#141414",
+    items: ["2 Zinger Burgers", "2 Chicken Pc", "2 Reg Drinks"]
+  },
+  {
+    id: "drop-kabab-pizza-sizes",
+    catLabel: "Kabab Pizza",
+    name: "Kabab Pizza Special Sizes",
+    price: 600,
+    img: "assets/deal-drop-kabab-pizza-sizes.jpg",
+    bgColor: "#5C1B02",
+    items: ["Small Kabab Pizza — Rs. 600", "Medium Kabab Pizza — Rs. 800", "Large Kabab Pizza — Rs. 1,100"],
+    variants: [
+      { label: "Small", price: 600 },
+      { label: "Medium", price: 800 },
+      { label: "Large", price: 1100 }
+    ]
+  },
+  {
+    id: "drop-malai-boti-1100",
+    catLabel: "Special Pizza",
+    name: "Malai Boti Pizza (Large)",
+    price: 1100,
+    img: "assets/deal-drop-malai-boti-1100.jpg",
+    bgColor: "#B3100A",
+    items: ["1 Large Malai Boti Pizza"]
+  },
+  {
+    id: "drop-10wings-700",
+    catLabel: "Crispy Wings",
+    name: "Crispy Chicken Hot Wings (10 Pcs)",
+    price: 700,
+    img: "assets/deal-drop-10wings-700.jpg",
+    bgColor: "#2B0B03",
+    items: ["10 Pcs Crispy Chicken Wings", "Dipping Sauce"]
+  },
+  {
+    id: "drop-loaded-treat",
+    catLabel: "Loaded Treat",
+    name: "The Loaded Treat Crispy Bite",
+    price: 500,
+    img: "assets/deal-drop-loaded-treat.jpg",
+    bgColor: "#E8BA06",
+    items: ["Half Tray — Rs. 500", "Full Tray — Rs. 700"],
+    variants: [
+      { label: "Half", price: 500 },
+      { label: "Full", price: 700 }
+    ]
+  },
+  {
+    id: "drop-3zingers-999",
+    catLabel: "Three Zingers",
+    name: "Three Zingers One Deal!",
+    price: 999,
+    img: "assets/deal-drop-3zingers-999.jpg",
+    bgColor: "#3D1103",
+    items: ["3 Zinger Burgers", "500 ml Drink"]
+  },
+  {
+    id: "drop-crispy-1140",
+    catLabel: "Crispy Deal",
+    name: "Crispy Deal — 2 Zingers, Fries & 5 Wings",
+    price: 1140,
+    img: "assets/deal-drop-crispy-1140.jpg",
+    bgColor: "#141414",
+    items: ["2 Zinger Burgers", "1 Reg Fries", "5 Hot Wings", "1 Half L Drink"]
+  },
+  {
+    id: "drop-3burgers-750",
+    catLabel: "Unbeatable Deal",
+    name: "3 Crispy Burgers Special Deal",
+    price: 750,
+    img: "assets/deal-drop-3burgers-750.jpg",
+    bgColor: "#380D03",
+    items: ["3 Crispy Zinger Burgers (Was Rs. 870)"]
+  },
+  {
+    id: "drop-1chicken-250",
+    catLabel: "Crispy Snack",
+    name: "Crispy Fried Chicken — 1 Piece",
+    price: 250,
+    img: "assets/deal-drop-1chicken-250.jpg",
+    bgColor: "#329699",
+    items: ["1 Crispy Fried Chicken Piece"]
   }
 ];
 
@@ -1491,7 +1590,9 @@ let selectedVariants = {
   "poster-classic-pizza-sizes": 0,
   "drop-pizza-fries": 0,
   "drop-royal-pizza-sizes": 0,
-  "drop-fried-chicken-pcs": 0
+  "drop-fried-chicken-pcs": 0,
+  "drop-kabab-pizza-sizes": 0,
+  "drop-loaded-treat": 0
 };
 let activeReviewIdx = 0;
 
@@ -2024,7 +2125,7 @@ document.addEventListener("DOMContentLoaded", () => {
       moreDealsToggle.setAttribute("aria-expanded", String(isOpen));
       moreDealsPanel.setAttribute("aria-hidden", String(!isOpen));
       if (moreDealsLabel) {
-        moreDealsLabel.textContent = isOpen ? "Hide 29 Deals" : "View All 29 Deals";
+        moreDealsLabel.textContent = isOpen ? "Hide 39 Deals" : "View All 39 Deals";
       }
     });
   }
