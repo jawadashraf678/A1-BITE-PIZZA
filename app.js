@@ -1139,6 +1139,148 @@ const POSTER_DEALS = [
   }
 ];
 
+const DROPDOWN_DEALS = [
+  {
+    id: "drop-student-1250",
+    catLabel: "Student Deal 3",
+    name: "Student Deal 3 — Pizza & 2 Chicken Pc",
+    price: 1250,
+    img: "assets/deal-drop-student-1250.jpg",
+    bgColor: "#B30404",
+    items: ["1 Zinger Burger", "1 Small Pizza", "2 Chicken Pc", "1 Fries", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-student-470",
+    catLabel: "Student Deal 1",
+    name: "Student Deal 1 — Zinger Combo",
+    price: 470,
+    img: "assets/deal-drop-student-470.jpg",
+    bgColor: "#241911",
+    items: ["1 Zinger Burger", "1 Fries", "1 Drink"]
+  },
+  {
+    id: "drop-crispy-1190",
+    catLabel: "Crispy Deal 1",
+    name: "Crispy Deal 1 — 2 Zingers & 5 Wings",
+    price: 1190,
+    img: "assets/deal-drop-crispy-1190.jpg",
+    bgColor: "#F2B613",
+    items: ["2 Zinger Burgers", "5 Hot Wings", "1 Fries", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-mega-1900",
+    catLabel: "Mega Deal",
+    name: "Mega Deal — 2 Zingers & 2 Small Pizzas",
+    price: 1900,
+    img: "assets/deal-drop-mega-1900.jpg",
+    bgColor: "#1B1B1B",
+    items: ["2 Zinger Burgers", "2 Small Pizza", "5 Hot Wings", "1 Fries", "1 Drink 1.5L"]
+  },
+  {
+    id: "drop-wrap-1250",
+    catLabel: "Crispy Deal 2",
+    name: "Wrap Up Your Hunger — Zinger & Wrap",
+    price: 1250,
+    img: "assets/deal-drop-wrap-1250.jpg",
+    bgColor: "#1F2625",
+    items: ["1 Zinger Burger", "1 Zinger Wrap", "5 Hot Wings", "1 R Fries", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-combo-1450",
+    catLabel: "Crispy Deal 3",
+    name: "Combo Deal — Zinger, 2 Pizzas & 2 Chicken Pc",
+    price: 1450,
+    img: "assets/deal-drop-combo-1450.jpg",
+    bgColor: "#1A120E",
+    items: ["1 Zinger Burger", "2 Small Pizza", "2 Chicken Pc", "1 Fries R", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-cravings-470",
+    catLabel: "Cravings Combo",
+    name: "Cravings Combo — Burger, Fries & Drink",
+    price: 470,
+    img: "assets/deal-drop-cravings-470.jpg",
+    bgColor: "#1D1F21",
+    items: ["1 Burger", "1 Reg Drink", "1 Reg Fries"]
+  },
+  {
+    id: "drop-stuffed-2250",
+    catLabel: "Twin Crust Deal",
+    name: "Large Stuffed Crust & Malai Boti Deal",
+    price: 2250,
+    img: "assets/deal-drop-stuffed-2250.jpg",
+    bgColor: "#0D0D0F",
+    items: ["1 Large Stuffed Crust Pizza", "1 L Malai Boti Pizza", "1.5 L Drink"]
+  },
+  {
+    id: "drop-pizza-fries",
+    catLabel: "Loaded Fries",
+    name: "Loaded Pizza Fries Special",
+    price: 500,
+    img: "assets/deal-drop-pizza-fries.jpg",
+    bgColor: "#E5A10B",
+    items: ["Half Plate — Rs. 500", "Full Plate — Rs. 700"],
+    variants: [
+      { label: "Half", price: 500 },
+      { label: "Full", price: 700 }
+    ]
+  },
+  {
+    id: "drop-crunch-2690",
+    catLabel: "Mega Crunch",
+    name: "Mega Crunch Combo — Family Feast",
+    price: 2690,
+    img: "assets/deal-drop-crunch-2690.jpg",
+    bgColor: "#F25C05",
+    items: ["5 Chicken Pcs", "10 Hot Wings", "10 Nuggets", "1 Large Fries", "1 Drink 1.5 L"]
+  },
+  {
+    id: "drop-feast-3190",
+    catLabel: "Crispy Deal 8",
+    name: "Family Special Feast — Large Pizza & Pasta",
+    price: 3190,
+    img: "assets/deal-drop-feast-3190.jpg",
+    bgColor: "#FAF7F2",
+    items: ["1 Large Pizza", "1 Larger Pasta", "2 Zinger Burgers", "3 Chicken Pcs", "1 Large Fries", "1 Drink 1.5 L"]
+  },
+  {
+    id: "drop-combo-2490",
+    catLabel: "Crispy Deal 6",
+    name: "Pizza & Zinger Party Deal",
+    price: 2490,
+    img: "assets/deal-drop-combo-2490.jpg",
+    bgColor: "#222426",
+    items: ["1 Medium Pizza", "1 Small Pizza", "2 Zinger Burgers", "3 Chicken Pcs", "1 Fries (R)", "1 Drink 1.5 L"]
+  },
+  {
+    id: "drop-family-1900",
+    catLabel: "Family Deal",
+    name: "Family Deal — 2 Zingers, 2 Pizzas & Wings",
+    price: 1900,
+    img: "assets/deal-drop-family-1900.jpg",
+    bgColor: "#AE0505",
+    items: ["2 Zinger Burgers", "2 Small Pizzas", "1 Fries", "5 Hot Wings", "1 Drink 1.5 L"]
+  },
+  {
+    id: "drop-student-900",
+    catLabel: "Student Deal 2",
+    name: "Student Deal 2 — Zinger & Small Pizza",
+    price: 900,
+    img: "assets/deal-drop-student-900.jpg",
+    bgColor: "#231B13",
+    items: ["1 Zinger Burger", "1 Small Pizza (R)", "1 Fries", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-feast-1590",
+    catLabel: "Family Feast",
+    name: "Family Feast Deal — Pasta, Pizzas & Wings",
+    price: 1590,
+    img: "assets/deal-drop-feast-1590.jpg",
+    bgColor: "#2D231B",
+    items: ["Half Pasta", "2 Small Pizza", "5 Hot Wings", "1 Drink 500 ml"]
+  }
+];
+
 const REVIEWS = [
   {
     heading: "Delicious Food!",
@@ -1209,7 +1351,8 @@ let selectedVariants = {
   "more-pasta": 0,
   "drink-coke": 0,
   "drink-water": 0,
-  "poster-classic-pizza-sizes": 0
+  "poster-classic-pizza-sizes": 0,
+  "drop-pizza-fries": 0
 };
 let activeReviewIdx = 0;
 
@@ -1239,6 +1382,7 @@ function addToCart(item) {
   updateCartUI();
   renderDeals();
   renderPosterDeals();
+  renderDropdownDeals();
   renderMenuItems();
   showToast(`Added "${item.name}" to your cart!`);
 }
@@ -1254,6 +1398,7 @@ function updateQty(id, delta) {
   updateCartUI();
   renderDeals();
   renderPosterDeals();
+  renderDropdownDeals();
   renderMenuItems();
 }
 
@@ -1438,16 +1583,8 @@ function renderDeals() {
     .join("");
 }
 
-function renderPosterDeals() {
-  const grid = document.getElementById("posterDealsGrid");
-  if (!grid) return;
-
-  const filtered =
-    activePosterCat === "all"
-      ? POSTER_DEALS
-      : POSTER_DEALS.filter((deal) => deal.cat === activePosterCat);
-
-  grid.innerHTML = filtered
+function renderPosterCardList(deals) {
+  return deals
     .map((deal) => {
       let price = deal.price;
       let cartId = deal.id;
@@ -1509,6 +1646,24 @@ function renderPosterDeals() {
       `;
     })
     .join("");
+}
+
+function renderPosterDeals() {
+  const grid = document.getElementById("posterDealsGrid");
+  if (!grid) return;
+
+  const filtered =
+    activePosterCat === "all"
+      ? POSTER_DEALS
+      : POSTER_DEALS.filter((deal) => deal.cat === activePosterCat);
+
+  grid.innerHTML = renderPosterCardList(filtered);
+}
+
+function renderDropdownDeals() {
+  const grid = document.getElementById("moreDealsGrid");
+  if (!grid) return;
+  grid.innerHTML = renderPosterCardList(DROPDOWN_DEALS);
 }
 
 function renderMenuItems() {
@@ -1686,6 +1841,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderCategories();
   renderPizzaBuilder();
   renderPosterDeals();
+  renderDropdownDeals();
   renderDeals();
   renderMenuItems();
   renderReviews();
@@ -1717,6 +1873,22 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".open-cart-trigger").forEach((btn) => btn.addEventListener("click", openCart));
   document.getElementById("closeCartBtn").addEventListener("click", closeCart);
   document.getElementById("cartBackdrop").addEventListener("click", closeCart);
+
+  // Deals Dropdown Toggle (Exclusive 15 Combo Posters)
+  const moreDealsToggle = document.getElementById("moreDealsToggle");
+  const moreDealsBox = document.getElementById("moreDealsBox");
+  const moreDealsPanel = document.getElementById("moreDealsPanel");
+  const moreDealsLabel = document.getElementById("moreDealsToggleLabel");
+  if (moreDealsToggle && moreDealsBox && moreDealsPanel) {
+    moreDealsToggle.addEventListener("click", () => {
+      const isOpen = moreDealsBox.classList.toggle("open");
+      moreDealsToggle.setAttribute("aria-expanded", String(isOpen));
+      moreDealsPanel.setAttribute("aria-hidden", String(!isOpen));
+      if (moreDealsLabel) {
+        moreDealsLabel.textContent = isOpen ? "Hide 15 Deals" : "View All 15 Deals";
+      }
+    });
+  }
 
   // Add Custom Pizza from Builder
   const addCustomPizzaBtn = document.getElementById("addCustomPizzaBtn");
@@ -1789,13 +1961,14 @@ document.addEventListener("DOMContentLoaded", () => {
     if (posterVarPill) {
       selectedVariants[posterVarPill.dataset.posterVariant] = Number(posterVarPill.dataset.variantIdx);
       renderPosterDeals();
+      renderDropdownDeals();
       return;
     }
 
     // Add Poster Deal to Cart
     const addPosterBtn = e.target.closest("[data-add-poster]");
     if (addPosterBtn) {
-      const deal = POSTER_DEALS.find((d) => d.id === addPosterBtn.dataset.addPoster);
+      const deal = [...POSTER_DEALS, ...DROPDOWN_DEALS].find((d) => d.id === addPosterBtn.dataset.addPoster);
       if (deal) {
         if (deal.variants) {
           const chosen = deal.variants[selectedVariants[deal.id] || 0];
