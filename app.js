@@ -1278,6 +1278,143 @@ const DROPDOWN_DEALS = [
     img: "assets/deal-drop-feast-1590.jpg",
     bgColor: "#2D231B",
     items: ["Half Pasta", "2 Small Pizza", "5 Hot Wings", "1 Drink 500 ml"]
+  },
+  {
+    id: "drop-big-bites-999",
+    catLabel: "Big Bites",
+    name: "Big Bites Deal — 2 Zingers & 5 Hot Wings",
+    price: 999,
+    img: "assets/deal-drop-big-bites-999.jpg",
+    bgColor: "#3D0103",
+    items: ["2 Zinger Burgers", "5 Hot Wings", "1 Reg Drink"]
+  },
+  {
+    id: "drop-nuggets-500",
+    catLabel: "Kids & Snacks",
+    name: "Nuggets, Fries & Mango Juice Combo",
+    price: 500,
+    img: "assets/deal-drop-nuggets-500.jpg",
+    bgColor: "#141414",
+    items: ["5 Nuggets", "1 Reg Fries", "1 Fruit Drink"]
+  },
+  {
+    id: "drop-royal-pizza-sizes",
+    catLabel: "Royal Pizza",
+    name: "The Royal Pizza Special Sizes",
+    price: 600,
+    img: "assets/deal-drop-royal-pizza-sizes.jpg",
+    bgColor: "#9B1D00",
+    items: ["Small — Rs. 600", "Medium — Rs. 800", "Large — Rs. 1,100"],
+    variants: [
+      { label: "Small", price: 600 },
+      { label: "Medium", price: 800 },
+      { label: "Large", price: 1100 }
+    ]
+  },
+  {
+    id: "drop-mighty-580",
+    catLabel: "Signature Burger",
+    name: "Mighty Burger Special",
+    price: 580,
+    img: "assets/deal-drop-mighty-580.jpg",
+    bgColor: "#0D0D0D",
+    items: ["1 Double Crispy Mighty Zinger Burger"]
+  },
+  {
+    id: "drop-2person-1450",
+    catLabel: "2 Person Deal",
+    name: "2 Person Deal — 2 Small Pizzas & Zinger",
+    price: 1450,
+    img: "assets/deal-drop-2person-1450.jpg",
+    bgColor: "#BA2002",
+    items: ["1 Zinger Burger", "2 Small Pizzas", "2 Chicken Pcs", "1 Reg Fries", "1 Half L Drink"]
+  },
+  {
+    id: "drop-special-family-2500",
+    catLabel: "Special Family Deal",
+    name: "Special Family Deal — 4 Zingers & 2 Loaded Fries",
+    price: 2500,
+    img: "assets/deal-drop-special-family-2500.jpg",
+    bgColor: "#222426",
+    items: ["4 Zinger Burgers", "2 Loaded Fries (Half)", "1.5 L Drink"]
+  },
+  {
+    id: "drop-4zingers-pizza-2200",
+    catLabel: "Family Deal",
+    name: "Family Combo — 4 Zingers & Large Pizza",
+    price: 2200,
+    img: "assets/deal-drop-4zingers-pizza-2200.jpg",
+    bgColor: "#1D1E20",
+    items: ["4 Zinger Burgers", "1 Large Pizza", "1.5 L Drink"]
+  },
+  {
+    id: "drop-3zingers-1100",
+    catLabel: "Group Burger Deal",
+    name: "3 Zinger Burgers & 3 Drinks",
+    price: 1100,
+    img: "assets/deal-drop-3zingers-1100.jpg",
+    bgColor: "#48021A",
+    items: ["3 Zinger Burgers", "3 Regular Drinks"]
+  },
+  {
+    id: "drop-wings-pizza-850",
+    catLabel: "Snack Feast",
+    name: "Small Pizza, 5 Hot Wings & 2 Drinks",
+    price: 850,
+    img: "assets/deal-drop-wings-pizza-850.jpg",
+    bgColor: "#430114",
+    items: ["1 Small Pizza", "5 Hot Wings", "2 Regular Drinks"]
+  },
+  {
+    id: "drop-tuesday-1650",
+    catLabel: "Tuesday Offer",
+    name: "Tuesday Offer — 5 Zinger Burgers & 1.5L Drink",
+    price: 1650,
+    img: "assets/deal-drop-tuesday-1650.jpg",
+    bgColor: "#283931",
+    items: ["5 Zinger Burgers", "1.5 Ltr Drink"]
+  },
+  {
+    id: "drop-choice-pizzas-1250",
+    catLabel: "Choice Pizza Deal",
+    name: "1 Large + 1 Small Pizza (Your Choice Flavour)",
+    price: 1250,
+    img: "assets/deal-drop-choice-pizzas-1250.jpg",
+    bgColor: "#1C1C1C",
+    items: ["1 Large Pizza (Choice Flavour)", "1 Small Pizza", "1 Ltr Drink"]
+  },
+  {
+    id: "drop-8zingers-2500",
+    catLabel: "Mega Family Deal",
+    name: "Mega Family Deal — 8 Zinger Burgers & 1.5L Coke",
+    price: 2500,
+    img: "assets/deal-drop-8zingers-2500.jpg",
+    bgColor: "#4B170E",
+    items: ["8 Zinger Burgers", "1.5 Ltr Coke"]
+  },
+  {
+    id: "drop-fried-chicken-pcs",
+    catLabel: "Crispy Fried Chicken",
+    name: "Crispy Fried Chicken Piece Offers",
+    price: 250,
+    img: "assets/deal-drop-fried-chicken-pcs.jpg",
+    bgColor: "#FAF6EE",
+    items: ["1 Piece — Rs. 250", "2 Pieces — Rs. 440", "3 Pieces — Rs. 660", "4 Pieces — Rs. 880"],
+    variants: [
+      { label: "1 Piece", price: 250 },
+      { label: "2 Pieces", price: 440 },
+      { label: "3 Pieces", price: 660 },
+      { label: "4 Pieces", price: 880 }
+    ]
+  },
+  {
+    id: "drop-cheese-rolls-1350",
+    catLabel: "Rolls & Wings Deal",
+    name: "4 Cheese Rolls, 5 Spicy Hot Wings & Fries",
+    price: 1350,
+    img: "assets/deal-drop-cheese-rolls-1350.jpg",
+    bgColor: "#48021D",
+    items: ["4 Cheese Rolls", "5 Spicy Hot Wings", "1 Fries", "2 Drinks"]
   }
 ];
 
@@ -1352,7 +1489,9 @@ let selectedVariants = {
   "drink-coke": 0,
   "drink-water": 0,
   "poster-classic-pizza-sizes": 0,
-  "drop-pizza-fries": 0
+  "drop-pizza-fries": 0,
+  "drop-royal-pizza-sizes": 0,
+  "drop-fried-chicken-pcs": 0
 };
 let activeReviewIdx = 0;
 
@@ -1885,7 +2024,7 @@ document.addEventListener("DOMContentLoaded", () => {
       moreDealsToggle.setAttribute("aria-expanded", String(isOpen));
       moreDealsPanel.setAttribute("aria-hidden", String(!isOpen));
       if (moreDealsLabel) {
-        moreDealsLabel.textContent = isOpen ? "Hide 15 Deals" : "View All 15 Deals";
+        moreDealsLabel.textContent = isOpen ? "Hide 29 Deals" : "View All 29 Deals";
       }
     });
   }
