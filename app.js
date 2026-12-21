@@ -981,6 +981,161 @@ const POSTER_DEALS = [
     img: "assets/deal-takeaway-850.jpg",
     bgColor: "#1D0A06",
     items: ["2 Crispy Zinger Burgers", "Fries", "Cola Next Drink"]
+  },
+  {
+    id: "poster-mega-crown-1700",
+    cat: "daily",
+    catLabel: "Mega Deal",
+    name: "Mega Deal of the Day — Crown Crust & 2 Zingers",
+    price: 1700,
+    img: "assets/deal-mega-crown-1700.jpg",
+    bgColor: "#2C2E2B",
+    items: ["1 Crown Crust Pizza", "2 Zinger Burgers", "1 Large Fries", "1 Drink"]
+  },
+  {
+    id: "poster-crown-crust-l-1100",
+    cat: "daily",
+    catLabel: "Special Offer",
+    name: "Crown Crust Pizza (L) Special Offer",
+    price: 1100,
+    img: "assets/deal-crown-crust-l-1100.jpg",
+    bgColor: "#2A2B26",
+    items: ["1 Large Crown Crust Pizza (Was Rs. 1,400)"]
+  },
+  {
+    id: "poster-fries-pasta-1250",
+    cat: "daily",
+    catLabel: "Fries & Pasta",
+    name: "Loaded Fries & Pasta Combo",
+    price: 1250,
+    img: "assets/deal-fries-pasta-1250.jpg",
+    bgColor: "#460103",
+    items: ["Full Creamy Loaded Fries", "Pasta (Half)", "500 ml Drink"]
+  },
+  {
+    id: "poster-shawarma-combo-400",
+    cat: "daily",
+    catLabel: "Quick Combo",
+    name: "Shawarma, Fries & Drink Combo",
+    price: 400,
+    img: "assets/deal-shawarma-combo-400.jpg",
+    bgColor: "#541111",
+    items: ["1 Chicken Shawarma", "Fries", "345 ml Drink"]
+  },
+  {
+    id: "poster-club-sandwich-600",
+    cat: "daily",
+    catLabel: "Best Value Combo",
+    name: "Club Sandwich Best Value Combo",
+    price: 600,
+    img: "assets/deal-club-sandwich-600.jpg",
+    bgColor: "#0B0B0D",
+    items: ["1 Club Sandwich", "Fries", "Drink (R)"]
+  },
+  {
+    id: "poster-4-shawarma-1500",
+    cat: "family",
+    catLabel: "Group Deal",
+    name: "4 Chicken Shawarma & Nuggets Combo",
+    price: 1500,
+    img: "assets/deal-4-shawarma-1500.jpg",
+    bgColor: "#FAECD9",
+    items: ["4 Chicken Shawarmas", "5 Nuggets", "Fries", "1.5 L Drink"]
+  },
+  {
+    id: "poster-pizza-trio-1750",
+    cat: "family",
+    catLabel: "Pizza Trio",
+    name: "3-Pizza Flavour Trio (L + M + S)",
+    price: 1750,
+    img: "assets/deal-pizza-trio-1750.jpg",
+    bgColor: "#BA4F00",
+    items: ["1 Large Tikka Pizza", "1 Medium Fajita Pizza", "1 Small Hot & Spicy Pizza", "1.5 L Cola Next"]
+  },
+  {
+    id: "poster-pizza-combo-1650",
+    cat: "family",
+    catLabel: "Pizza Combo",
+    name: "Pizza Combo! (Tikka L + Fajita M)",
+    price: 1650,
+    img: "assets/deal-pizza-combo-1650.jpg",
+    bgColor: "#48140C",
+    items: ["1 Large Tikka Pizza", "1 Medium Fajita Pizza", "Fries", "1.5 L Drink"]
+  },
+  {
+    id: "poster-best-pizzas-1950",
+    cat: "family",
+    catLabel: "Today Best Deal",
+    name: "Twin Large Pizzas (Malai Boti + Fajita)",
+    price: 1950,
+    img: "assets/deal-best-pizzas-1950.jpg",
+    bgColor: "#F29C0F",
+    items: ["1 L Malai Boti Pizza", "1 L Fajita Pizza", "1.5 L Drink"]
+  },
+  {
+    id: "poster-big-bite-combo-1900",
+    cat: "family",
+    catLabel: "Big Bite Combo",
+    name: "Big Bite Combo (3 Zingers + 2 Shawarma)",
+    price: 1900,
+    img: "assets/deal-big-bite-combo-1900.jpg",
+    bgColor: "#D12E00",
+    items: ["3 Zinger Burgers", "2 Chicken Shawarmas", "2 Fries", "1 Drink 1.5 L"]
+  },
+  {
+    id: "poster-burger-feast-1650",
+    cat: "family",
+    catLabel: "Burger Deal",
+    name: "4-Burger Deal (2 Zingers + 2 Boti)",
+    price: 1650,
+    img: "assets/deal-burger-feast-1650.jpg",
+    bgColor: "#750205",
+    items: ["2 Zinger Burgers", "2 Boti Burgers", "2 Fries", "1 Drink 1.5 L"]
+  },
+  {
+    id: "poster-mega-pizzas-1650",
+    cat: "family",
+    catLabel: "Mega Deal",
+    name: "Twin Medium Pizzas (Malai Boti + Crown Crust)",
+    price: 1650,
+    img: "assets/deal-mega-pizzas-1650.jpg",
+    bgColor: "#211E1D",
+    items: ["1 Malai Boti Pizza (M)", "1 Crown Crust Pizza (M)", "1 Drink 1.5 L"]
+  },
+  {
+    id: "poster-crunch-bite-1850",
+    cat: "family",
+    catLabel: "Crunch Bite & Sip",
+    name: "Crunch Bite & Sip Family Deal",
+    price: 1850,
+    img: "assets/deal-crunch-bite-1850.jpg",
+    bgColor: "#B71C04",
+    items: ["1 Royal Kabab Pizza", "2 Zinger Burgers", "2 Chicken Pcs", "1 Drink 1.5 L"]
+  },
+  {
+    id: "poster-ultimate-pizza-2200",
+    cat: "family",
+    catLabel: "Ultimate Deal",
+    name: "The Ultimate 3-Medium Pizza Deal",
+    price: 2200,
+    img: "assets/deal-ultimate-pizza-2200.jpg",
+    bgColor: "#3D4442",
+    items: ["1 Malai Boti Pizza (M)", "1 Chicken Fajita (M)", "1 Royal Kabab Pizza (M)", "1 Drink 1.5 L"]
+  },
+  {
+    id: "poster-classic-pizza-sizes",
+    cat: "daily",
+    catLabel: "Pizza Size Offer",
+    name: "Classic Pizza Special Sizes",
+    price: 300,
+    img: "assets/deal-classic-pizza-sizes.jpg",
+    bgColor: "#141414",
+    items: ["Small Pizza — Rs. 300", "Medium Pizza — Rs. 500", "Large Pizza — Rs. 800"],
+    variants: [
+      { label: "Small", price: 300 },
+      { label: "Medium", price: 500 },
+      { label: "Large", price: 800 }
+    ]
   }
 ];
 
@@ -1053,7 +1208,8 @@ let selectedVariants = {
   "fries-all": 0,
   "more-pasta": 0,
   "drink-coke": 0,
-  "drink-water": 0
+  "drink-water": 0,
+  "poster-classic-pizza-sizes": 0
 };
 let activeReviewIdx = 0;
 
@@ -1293,13 +1449,37 @@ function renderPosterDeals() {
 
   grid.innerHTML = filtered
     .map((deal) => {
-      const qty = getCartQty(deal.id);
+      let price = deal.price;
+      let cartId = deal.id;
+      let variantHTML = "";
+
+      if (deal.variants) {
+        const vIdx = selectedVariants[deal.id] || 0;
+        const chosen = deal.variants[vIdx];
+        price = chosen.price;
+        cartId = `${deal.id}-${chosen.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+        variantHTML = `
+          <div class="variant-pills">
+            ${deal.variants
+              .map(
+                (v, idx) => `
+              <button type="button" class="variant-pill ${idx === vIdx ? "active" : ""}" data-poster-variant="${deal.id}" data-variant-idx="${idx}">
+                ${v.label} • ${formatRs(v.price)}
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+        `;
+      }
+
+      const qty = getCartQty(cartId);
       const actionHTML =
         qty > 0
           ? `<div class="qty-control poster-qty-control">
-               <button type="button" class="qty-btn" data-dec-id="${deal.id}">−</button>
+               <button type="button" class="qty-btn" data-dec-id="${cartId}">−</button>
                <span>${qty} in Cart</span>
-               <button type="button" class="qty-btn" data-inc-id="${deal.id}">+</button>
+               <button type="button" class="qty-btn" data-inc-id="${cartId}">+</button>
              </div>`
           : `<button type="button" class="add-btn add-btn-crimson" data-add-poster="${deal.id}">
                <span>Add Deal to Cart</span>
@@ -1316,11 +1496,12 @@ function renderPosterDeals() {
               <span class="deal-cat-label">${deal.catLabel}</span>
               <div class="poster-deal-top">
                 <h3>${deal.name}</h3>
-                <span class="poster-deal-price">${formatRs(deal.price)}</span>
+                <span class="poster-deal-price">${formatRs(price)}</span>
               </div>
               <ul class="poster-deal-items">
                 ${deal.items.map((it) => `<li>${it}</li>`).join("")}
               </ul>
+              ${variantHTML}
             </div>
             <div class="card-action-row">${actionHTML}</div>
           </div>
@@ -1603,11 +1784,30 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    // Poster Deal Variant Pill Click
+    const posterVarPill = e.target.closest("[data-poster-variant]");
+    if (posterVarPill) {
+      selectedVariants[posterVarPill.dataset.posterVariant] = Number(posterVarPill.dataset.variantIdx);
+      renderPosterDeals();
+      return;
+    }
+
     // Add Poster Deal to Cart
     const addPosterBtn = e.target.closest("[data-add-poster]");
     if (addPosterBtn) {
       const deal = POSTER_DEALS.find((d) => d.id === addPosterBtn.dataset.addPoster);
-      if (deal) addToCart({ id: deal.id, name: deal.name, price: deal.price });
+      if (deal) {
+        if (deal.variants) {
+          const chosen = deal.variants[selectedVariants[deal.id] || 0];
+          addToCart({
+            id: `${deal.id}-${chosen.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
+            name: `${deal.name} (${chosen.label})`,
+            price: chosen.price
+          });
+        } else {
+          addToCart({ id: deal.id, name: deal.name, price: deal.price });
+        }
+      }
       return;
     }
 
