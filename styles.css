@@ -3299,6 +3299,7 @@ button {
     url("assets/studio-food-backdrop.jpg") center/cover no-repeat;
   color: var(--white);
   padding: 132px 0 96px;
+  text-align: center;
   overflow: hidden;
 }
 
